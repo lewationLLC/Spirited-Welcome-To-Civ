@@ -240,5 +240,12 @@ prompt starts with the same style line those use:
 | 6 | The Bridge | Cold pale palette. A colossal pale-white marble giant stands in a wide river with its knees underwater, towering over a long stone bridge and a futuristic-classical city; two 16-year-old Black boys launch into the air from the bridge toward it, one trailing wind, one trailing fire. |
 | 7 | Colossus defeat | A colossal white marble giant with a hole through its chest breaks apart into chunks that dissolve into white dust and light before hitting the river below; two boys hover in front of it, one wreathed in wind, one in fire, fists extended. |
 
+**Generated 2026-12-14** (in Kilo's Higgsfield library):
+- #1 Sand Serpent model sheet: `36ef73cd-bbe9-4d4a-9b46-2f9801831455`
+- #3 The Beast model sheet: `c8a68cd9-b260-4122-8aa0-495dab2e38d2`
+- #5 Colossus Celestial model sheet: `d2962295-84ab-4932-96b5-418cd73b47f5`
+
+Use these as reference images in later scene prompts so each boss stays on-model.
+
 Reuse Jaun's existing model sheet (generation `dc2c75b2`) as the reference
 image for #2, #4, #6 and #7 so he stays on-model.
