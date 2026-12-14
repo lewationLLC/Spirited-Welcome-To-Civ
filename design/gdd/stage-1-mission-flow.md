@@ -1,0 +1,99 @@
+# Stage 1 Mission Flow (Story Lane)
+
+*Created: 2026-12-14 from Kilo's outline*
+*Status: Draft (for Kilo's review)*
+*See also: [game-concept.md](game-concept.md), the location briefs in `design/`.*
+
+Stage 1 is the linear story lane, played as **Jaun only**. It has two acts and
+ends when Crowe tells Jaun he knows where his twin brother is. Stage 2 is the
+open world (Myria Valley, the Frozenkeep and Swordstone Village).
+
+Items marked **[OPEN]** need Kilo's decision.
+
+---
+
+## Language: High Lucarian
+
+Jaun speaks High Lucarian, and the player hears it as **Sims-style gibberish**,
+the way everyone else in the world experiences it. Characters who know a
+little Lucarian (Yoru, Crowe, later Khris) translate for the player.
+Subtitles for Jaun's lines: **[OPEN]** none, or only when someone translates?
+
+---
+
+## Act 1
+
+| # | Map / mission | Type | What happens |
+| ---- | ---- | ---- | ---- |
+| 1.1 | **The Edge** | Playable | Jaun meets **Sol**. They fly into the Arrowhead, known as the Edge of Civilization. |
+| 1.2 | **The storm** | **[OPEN]** cutscene or flight segment | Jaun and Sol are caught in a storm. |
+| 1.3 | **The Hotel in the Middle of Nowhere** | Simple playable stage, little functionality | A stop in the storm. |
+| 1.4 | **Boss 1: The Sand Serpent** | Boss fight | After Jaun and Sol leave the Hotel. Ends Act 1. |
+
+Note: Jericho tells Jaun something before he leaves the Arrowhead (lay low,
+find his brother). **[OPEN]** Is that scene shown in 1.1, or only remembered in Act 2?
+
+## Act 2
+
+| # | Map / mission | Type | What happens |
+| ---- | ---- | ---- | ---- |
+| 2.1 | **Duneport market** | Playable (map 3) | Jaun and Sol come out of the storm into Duneport. In the market Sol is recognized and they're separated. Jaun watches her manager usher her into a **Transport** (a metal flying vehicle pushed up by fire, like a flying car or bus). |
+| 2.2 | Jaun alone | Cutscene | He remembers Jericho's words: lay low and find his brother. He leaves Duneport. |
+| 2.3 | **The Valley of Death** | Flight mission (on rails) | Jaun flies down the valley, dodging and shooting stationary targets and **man-bat creatures**, like a trench run in a Star Wars game. |
+| 2.4 | Arrival | Cutscene | Hands off to the Great Gate. |
+| 2.5 | **The Great Gate** | Mission | Already greyboxed in the first draft of the game files; use it as reference. |
+| 2.6 | **The Breach: protect the hostages** | Escort / defense fight | Jaun fights off soldiers to protect enslaved people. Each hostage has a health bar; **the mission fails if any hostage dies**. **Brick** is a large hostage: bigger model, bigger hitbox, more health. |
+| 2.7 | Brick | Cutscene | Jaun speaks life into Brick. Brick stands and walks off, away from the city, to find his destiny. |
+| 2.8 | Yoru and Igbo | Animated cutscene | Yoru and Igbo run into Jaun in the Breach. Jaun replies in High Lucarian. **Yoru** (a bastard child of a lesser Dawnfire family member) knows a little Lucarian. Jaun says he's seeking his brother, a mighty warrior. Yoru says he might find him through the **Dark Tournament**. |
+| 2.9 | **The Dark Tournament** | Three fights in a row in a cage arena | Jaun signs up and starts winning money to pay Yoru's debts. Fight 3 is **Boss 2: The Beast**. |
+| 2.10 | Crowe | Cutscene | **Crowe** approaches Jaun. Yoru steps in, then realizes he owes Crowe money too. Crowe will call it even if Jaun comes with him. In broken Lucarian, Crowe asks if Jaun has a twin brother. Jaun says yes, he's been looking for him. Crowe smiles: he knows exactly where he is. **End of Stage 1.** |
+
+Note: the old world map shows Death Valley as a cutscene. It is now a
+playable flight mission (2.3), and Duneport is a new map between the Hotel
+and the Valley. The overhead map in `design/world/` needs updating.
+
+---
+
+## After Stage 1: The Bridge and Khris's first day
+
+**[OPEN]** Where does this sit? It's after Crowe takes Jaun, so it's assumed
+to open Stage 2 at Crowe's Academy, before the open world unlocks.
+
+| # | Mission | Playable as | What happens |
+| ---- | ---- | ---- | ---- |
+| B.1 | **The Bridge: Boss 3, the Colossus Celestial** | Jaun **[OPEN]** confirm | Jaun fights the Colossus Celestial. |
+| B.2 | **Homeroom** | **Khris** (first time playable) | The morning after The Bridge. Khris sits next to Jaun in homeroom. |
+| B.3 | **The school day** | Khris | Jaun has hardly ever been around other people. Khris guides him to objectives across the school through **all six classes**, helping him fit in. **[OPEN]** Kilo to name the six classes and each one's objective. |
+| B.4 | **Gym class** | Cutscene | Crowe appears and explains the rules of the Bouts to Jaun and the player. Khris translates into the High Lucarian gibberish. |
+
+Playable characters unlock at story moments like this one: the player starts a
+level as the new character. **[OPEN]** When do Bunty and Shauna join?
+
+---
+
+## Bosses so far
+
+| # | Boss | Where |
+| ---- | ---- | ---- |
+| 1 | The Sand Serpent | After the Hotel (end of Act 1) |
+| 2 | The Beast | Dark Tournament, final cage fight |
+| 3 | The Colossus Celestial | The Bridge |
+| 4–9 | **[OPEN]** | |
+
+**Celestials**: all are pale white and made of a smooth, marble-like material
+that breaks apart and fades away when they're defeated. Besides the Colossus,
+Celestials appear very rarely in the open world as stronger-than-mini-boss
+spawns with better rare drops.
+
+---
+
+## Maps to build for Stage 1
+
+1. The Edge / the Arrowhead
+2. The Hotel in the Middle of Nowhere (simple)
+3. Sand Serpent arena **[OPEN]** its own map, or part of the storm desert?
+4. Duneport (market)
+5. The Valley of Death (flight run)
+6. The Great Gate (greybox exists)
+7. The Breach (streets, hostage fight)
+8. The Dark Tournament cage arena

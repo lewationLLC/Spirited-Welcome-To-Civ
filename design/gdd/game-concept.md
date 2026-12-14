@@ -14,10 +14,11 @@ answers on 2026-12-14. Anything still marked **[OPEN]** needs Kilo's decision.
 
 ## Elevator Pitch
 
-> It's an over-the-shoulder hack'n'slash looter where you play one of four
-> young Prime candidates (Wind, Fire, Staff/Shapeshifting or Ice), fight
-> through a story path into the open wilds of Myria Valley and the Frozenkeep,
-> and hunt bosses and rare Celestials for the loot to become a full Prime.
+> It's an over-the-shoulder action looter with hard-hitting, Arkham-style
+> combat. You start as Jaun, a wind-born Prime candidate who has barely met
+> other people, fight along a story path to Crowe's Academy, unlock his twin
+> Khris and their friends, then hunt bosses and rare Celestials across Myria
+> Valley and the Frozenkeep to become full Primes.
 
 ---
 
@@ -32,7 +33,7 @@ answers on 2026-12-14. Anything still marked **[OPEN]** needs Kilo's decision.
 | **Session Length** | 30 to 120 minutes |
 | **Monetization** | One-time purchase. The design leaves room for free or paid cosmetic drops later, to bring players back to grind. No cosmetics for sale at launch. |
 | **Estimated Scope** | Large (9+ months) for Book 1 |
-| **Comparable Titles** | *The Legend of Zelda: Breath of the Wild* and *Black Myth: Wukong* (feel references; sales not researched) |
+| **Comparable Titles** | *The Legend of Zelda: Breath of the Wild*, *Black Myth: Wukong*, the *Batman: Arkham* series (feel references; sales not researched) |
 
 ---
 
@@ -78,28 +79,36 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 
 ### Core Mechanics
 
-1. **Over-the-shoulder combat**: basic weapon attacks (stamina), elemental spells (mana). When mana is empty, fighting keeps going on stamina. Both bars can be upgraded.
-2. **Enemies and bosses**: enemies in tiers with health bars; 7–9 story bosses; mid-tier bosses in the open-world wilds; rare Celestials that are much stronger than mini-bosses and more likely to drop rare upgrades.
+1. **Over-the-shoulder combat**: hard-hitting and flowing, like the *Batman: Arkham* games. Heroes start with mostly martial arts (no powers) and a few weak elemental spells, and grow into their element. Spells use mana; basic fighting uses stamina once mana is empty. Both bars can be upgraded.
+1a. **Ultimates**: each hero has an ultimate charged by **landed** hits. Hits an enemy blocks don't charge it. Stronger ultimates take longer to charge. Strongest to weakest: Jaun, Khris, Shauna, Bunty.
+2. **Enemies and bosses**: enemies in tiers with health bars; 7–9 story bosses (so far: the Sand Serpent, the Beast, the Colossus Celestial); mid-tier bosses in the open-world wilds; rare Celestials that are much stronger than mini-bosses and more likely to drop rare upgrades. **Celestials** are pale white, made of a smooth marble-like material that breaks apart and fades when they're defeated.
 3. **Loot and gear upgrades**: drops give coins, gear and upgrade materials. **Kiku's Forge** upgrades weapons and armor. **Swordstone Village** raises weapon stats and adds enchantments.
-4. **Character growth**: XP raises your level; **spirit orbs** upgrade abilities a step at a time; each character has a **three-branch skill tree**. **Studying at the dorm desk** is where skills are progressed and spells refined.
+4. **Character growth**: XP raises your level; **spirit orbs** upgrade abilities a step at a time; each character has a **three-branch skill tree**. **Studying at the dorm desk** adds **Refinement** to spells: new attributes and behaviors such as heat-seeking, wider area, longer range or more power. Refinement costs XP and spirit orbs, which are farmed in the world or won in Bouts.
 5. **Traversal**: each Prime moves differently (Jaun's wind kit already exists: double jump, flight, wind dash, gust).
-6. **The Bouts**: Academy arena fights on the octagonal platform over the moat. Win by knocking the opponent off the platform or draining their health; at zero health a fighter kneels in surrender.
+6. **The Bouts**: fights in the Academy Arena (the Academy's southern wing) on the octagonal platform over the moat. Win by knocking the opponent off the platform or draining their health; at zero health a fighter kneels in surrender. The player can enter Bouts any time for XP and spirit orbs. Each Bout gives a random opponent with Fire, Water or Earth powers, drawn from a bank of 4 movesets per element.
 7. **Coins and cosmetics**: coins buy cosmetics for your character and for your **home base, your dorm room** at the Academy.
 
 ---
 
 ## Playable Characters (Book 1)
 
-| Character | Power | Notes |
-| ---- | ---- | ---- |
-| **Jaun** | Wind | Nightstorm heir; Stormcaller Spear. Wind kit exists in the greybox. |
-| **Khris** | Fire | Dawnfire heir; Dawnfire Spear. Jaun's twin. |
-| **Bunty** | Staff / Shapeshifting | Nature Prime candidate in the lore. |
-| **Shauna** | Ice | Frost family; ties to the Frozenkeep. |
+| Character | Power | Fighting style | Ultimate rank |
+| ---- | ---- | ---- | ---- |
+| **Jaun** | Wind | Mostly kicks: lots of jumping and spinning attacks. Movement kit exists in the greybox (double jump, flight, wind dash, gust). | 1 (strongest, slowest charge) |
+| **Khris** | Fire | Balanced hands and feet, like kickboxing, plus slashing attacks. | 2 |
+| **Shauna** | Ice | Sword plus ice spells (see below). | 3 |
+| **Bunty** | Staff / Shapeshifting | Summons a staff and swings it wildly at first; faces weaker, slower enemies early since he starts weak and slow. After special training with Jaun he gets swift, solid slashes and pokes. | 4 (weakest, fastest charge) |
 
-Each one gets its own spells, three-branch skill tree and movement.
-**[OPEN]** How the player picks: one character per save, switch at the dorm,
-or swap on the fly? Are all four playable from the start or unlocked by story?
+**Shauna's ice spells and their upgrade paths:**
+- Freezing cone.
+- Snowball → icicle → ice spike.
+- Lobbed ice block with splash damage → adds a slow on the main target → slows every target in the area.
+
+**How heroes unlock**: Jaun is the only playable hero until set story moments,
+where the player starts a level as the new character. Khris is first, the
+morning after The Bridge (see [stage-1-mission-flow.md](stage-1-mission-flow.md)).
+**[OPEN]** When Bunty and Shauna join, and whether the player can switch freely
+once they're unlocked.
 
 ---
 
@@ -107,14 +116,14 @@ or swap on the fly? Are all four playable from the start or unlocked by story?
 
 | Stage | Type | Contents |
 | ---- | ---- | ---- |
-| **Stage 1** | Story lane (linear) | **[OPEN]** Assumed: Wildlands of the West → Death Valley (cutscene) |
-| **Stage 2** | Story lane (linear) | **[OPEN]** Assumed: the Great Gate → the Breach → Crowe's Academy, first Bouts |
-| **Stage 3 (final)** | Open world | **Myria Valley**: the wild area with mid-tier bosses and Celestial spawns |
-| **Side open world** | Smaller open world | **The Frozenkeep** and nearby **Swordstone Village** (weapon stats and enchantments) |
-| **Home base** | Hub | Your dorm room at Crowe's Academy: study desk, cosmetics |
+| **Stage 1, Act 1** | Story lane | The Edge (the Arrowhead) → the storm → the Hotel in the Middle of Nowhere → Boss 1, the Sand Serpent |
+| **Stage 1, Act 2** | Story lane | Duneport → the Valley of Death (flight run) → the Great Gate → the Breach → the Dark Tournament (Boss 2, the Beast) → Crowe |
+| **Stage 2** | Open world | All of **Myria Valley**, plus the smaller **Frozenkeep** and **Swordstone Village** area |
+| **Home base** | Hub | Crowe's Academy: your dorm room (study desk, cosmetics), **Kiku's Forge** (a classroom), the **Academy Arena** (southern wing) |
 
-**[OPEN]** Where is Kiku's Forge? Where is the Academy Arena (in Myria City,
-inside or next to Myria Valley)? Is the Arrowhead a story stop or a later visit?
+Full mission list: [stage-1-mission-flow.md](stage-1-mission-flow.md).
+**[OPEN]** Where The Bridge (Boss 3) and Khris's first school day sit: assumed
+to open Stage 2 at the Academy.
 
 ---
 
@@ -148,9 +157,9 @@ fighting on stamina.
 Clear an enemy camp or a mid-tier boss; pick up loot, XP and spirit orbs.
 
 ### Session-Level (30–120 minutes)
-Head out from the dorm, hunt in Myria Valley or the Frozenkeep, fight a story
+Head out from the Academy, hunt in Myria Valley or the Frozenkeep, fight a story
 boss or chase a Celestial, then return to upgrade gear at Kiku's Forge or
-Swordstone Village, study at the desk, and spend coins.
+Swordstone Village, study at the desk, win Bouts for spirit orbs, and spend coins.
 
 ### Long-Term Progression
 Character level (XP), ability upgrades (spirit orbs), three-branch skill
@@ -254,11 +263,11 @@ The main cast are Black heroes from royal bloodlines, written and drawn with car
 - Four playable characters each need full animation sets.
 
 ### Open Questions
-1. How do players pick or switch between the four heroes?
-2. Which locations are Stage 1 and Stage 2?
-3. Where are Kiku's Forge and the Academy Arena on the map?
-4. Does studying at the desk cost something (spirit orbs, time, coins), or is it where orbs are spent?
-5. Is Death Valley only a cutscene, or a fight?
+1. When do Bunty and Shauna join, and can the player switch freely after?
+2. Where do The Bridge and Khris's school day sit?
+3. The six classes and each one's objective.
+4. Bosses 4–9.
+5. Subtitles for High Lucarian, or none?
 6. Age rating target.
 
 ---
@@ -270,8 +279,8 @@ stamina) against tiered enemies and one boss is fun, and the loot makes you
 want another fight.
 
 **Required for MVP**:
-1. Jaun: basic attacks, two or three wind spells, mana and stamina bars, his existing movement kit.
-2. Two enemy tiers with health bars and one mini-boss.
+1. Jaun: Arkham-style kick combos (jumping and spinning attacks), two or three weak wind spells, mana and stamina bars, his ultimate charged by landed hits, his existing movement kit.
+2. Two enemy tiers with health bars (one that blocks, so blocked hits don't charge the ultimate) and one mini-boss.
 3. Drops: coins, XP and spirit orbs, and one upgrade you can feel.
 
 **Explicitly NOT in MVP**:
