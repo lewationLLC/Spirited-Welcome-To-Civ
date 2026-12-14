@@ -251,6 +251,12 @@ prompt starts with the same style line those use:
 - The Beast v1: `c8a68cd9-b260-4122-8aa0-495dab2e38d2` (size approved; needs his human form, wings and tail)
 - Faceless marble giant: `d2962295-84ab-4932-96b5-418cd73b47f5`, **shelved for the Celestials folder** as a future Celestial
 
+**v2 (2026-12-14)**, in the Higgsfield project **Spirited — Bosses**
+(the shelved giant is in its **Celestials** folder):
+- Sand Serpent v2 (dark brown, jagged scales, sand stream): `fa8e3f9f-bae4-4ce7-bb32-2439d65fbb54`
+- Colossus Celestial v2 (marble knight, sword and shield): `812c17ee-acf3-4594-be06-4e47a91bca78`
+- The Beast v2 (human form + winged beast form): **not generated yet**; Higgsfield's daily limit was reached. Prompt is #3 above, using Beast v1 as the reference.
+
 Use these as reference images in later scene prompts so each boss stays on-model.
 
 Reuse Jaun's existing model sheet (generation `dc2c75b2`) as the reference
