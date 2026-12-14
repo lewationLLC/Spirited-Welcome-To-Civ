@@ -106,9 +106,11 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 
 **How heroes unlock**: Jaun is the only playable hero until set story moments,
 where the player starts a level as the new character. Khris is first, the
-morning after The Bridge (see [stage-1-mission-flow.md](stage-1-mission-flow.md)).
-**[OPEN]** When Bunty and Shauna join, and whether the player can switch freely
-once they're unlocked.
+day after The Bridge, then Bunty after the Prison Break (his staff starts as
+"The Stick" and becomes the Staff of Zulu as it's upgraded to extend), then
+Shauna in the Swordstone Village chapter. Details in
+[stage-1-mission-flow.md](stage-1-mission-flow.md). **[OPEN]** Whether the
+player can switch freely once heroes are unlocked.
 
 ---
 
@@ -122,8 +124,8 @@ once they're unlocked.
 | **Home base** | Hub | Crowe's Academy: your dorm room (study desk, cosmetics), **Kiku's Forge** (a classroom), the **Academy Arena** (southern wing) |
 
 Full mission list: [stage-1-mission-flow.md](stage-1-mission-flow.md).
-**[OPEN]** Where The Bridge (Boss 3) and Khris's first school day sit: assumed
-to open Stage 2 at the Academy.
+Stage 2 opens with **The Bridge** (Boss 3), right after the Dark Tournament,
+when Crowe takes Jaun to Myria City to meet Khris.
 
 ---
 
@@ -263,12 +265,11 @@ The main cast are Black heroes from royal bloodlines, written and drawn with car
 - Four playable characters each need full animation sets.
 
 ### Open Questions
-1. When do Bunty and Shauna join, and can the player switch freely after?
-2. Where do The Bridge and Khris's school day sit?
-3. The six classes and each one's objective.
-4. Bosses 4–9.
-5. Subtitles for High Lucarian, or none?
-6. Age rating target.
+1. Can the player switch freely between unlocked heroes?
+2. Classes 3–6 and each class's objective.
+3. Colossus Celestial vs Alpha Celestial: one creature or two names?
+4. Bosses 4–9 (revealed as the story is written; focus now is bosses 1–3).
+5. Age rating target.
 
 ---
 

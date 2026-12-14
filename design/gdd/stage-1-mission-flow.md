@@ -17,7 +17,8 @@ Items marked **[OPEN]** need Kilo's decision.
 Jaun speaks High Lucarian, and the player hears it as **Sims-style gibberish**,
 the way everyone else in the world experiences it. Characters who know a
 little Lucarian (Yoru, Crowe, later Khris) translate for the player.
-Subtitles for Jaun's lines: **[OPEN]** none, or only when someone translates?
+Jaun's High Lucarian lines are subtitled inside square brackets, e.g.
+`[I am looking for my brother.]`, so the player knows he's speaking Lucarian.
 
 ---
 
@@ -26,9 +27,9 @@ Subtitles for Jaun's lines: **[OPEN]** none, or only when someone translates?
 | # | Map / mission | Type | What happens |
 | ---- | ---- | ---- | ---- |
 | 1.1 | **The Edge** | Playable | Jaun meets **Sol**. They fly into the Arrowhead, known as the Edge of Civilization. |
-| 1.2 | **The storm** | **[OPEN]** cutscene or flight segment | Jaun and Sol are caught in a storm. |
-| 1.3 | **The Hotel in the Middle of Nowhere** | Simple playable stage, little functionality | A stop in the storm. |
-| 1.4 | **Boss 1: The Sand Serpent** | Boss fight | After Jaun and Sol leave the Hotel. Ends Act 1. |
+| 1.2 | **The storm** | Flight section | Jaun and Sol fly through a sandstorm. It ends with a boss health bar appearing out of nowhere as Jaun flies into a clearing, the eye of the storm. |
+| 1.3 | **The Hotel in the Middle of Nowhere** | Simple playable stage, little functionality | A stop before the storm. |
+| 1.4 | **Boss 1: The Sand Serpent** | Boss fight | In the eye of the storm, the Sand Serpent slithers out of the Shifting Sands. Ends Act 1. |
 
 Note: Jericho tells Jaun something before he leaves the Arrowhead (lay low,
 find his brother). **[OPEN]** Is that scene shown in 1.1, or only remembered in Act 2?
@@ -56,18 +57,36 @@ and the Valley. The overhead map in `design/world/` needs updating.
 
 ## After Stage 1: The Bridge and Khris's first day
 
-**[OPEN]** Where does this sit? It's after Crowe takes Jaun, so it's assumed
-to open Stage 2 at Crowe's Academy, before the open world unlocks.
+**The Bridge is Stage 2, Chapter 1.** It happens right after the Dark
+Tournament: Crowe takes Jaun to Myria City to meet Khris. Khris's school day
+is the day after, because school was cancelled after the attack.
 
 | # | Mission | Playable as | What happens |
 | ---- | ---- | ---- | ---- |
-| B.1 | **The Bridge: Boss 3, the Colossus Celestial** | Jaun **[OPEN]** confirm | Jaun fights the Colossus Celestial. |
-| B.2 | **Homeroom** | **Khris** (first time playable) | The morning after The Bridge. Khris sits next to Jaun in homeroom. |
-| B.3 | **The school day** | Khris | Jaun has hardly ever been around other people. Khris guides him to objectives across the school through **all six classes**, helping him fit in. **[OPEN]** Kilo to name the six classes and each one's objective. |
-| B.4 | **Gym class** | Cutscene | Crowe appears and explains the rules of the Bouts to Jaun and the player. Khris translates into the High Lucarian gibberish. |
+| 2-1 | **The Bridge: Boss 3, the Colossus Celestial** | Jaun | On the way into Myria City, Jaun fights and destroys the Celestial. Only the students who were on the Bridge know it was him. |
+| 2-2 | **Homeroom** | **Khris** (first time playable) | The day after The Bridge (school was cancelled after the attack). Khris sits next to Jaun in homeroom. |
+| 2-3 | **The school day** | Khris | Jaun has hardly ever been around other people. Khris guides him to objectives across the school through **all six classes**, helping him fit in. |
+| 2-3a | Class 1: Homeroom | Khris | **[OPEN]** objective |
+| 2-3b | Class 2: **Gym, rankings** | Khris, then cutscene | Jaun goes to get his combat ranking. The equipment can't measure him and shows **"Result Unavailable"**. He's ranked **B** based on what they know of his fighting. Crowe appears and explains the rules of the Bouts to Jaun and the player; Khris translates into the High Lucarian gibberish. |
+| 2-3c–f | Classes 3–6 | Khris | **[OPEN]** names and objectives |
 
-Playable characters unlock at story moments like this one: the player starts a
-level as the new character. **[OPEN]** When do Bunty and Shauna join?
+**Name check:** Kilo called the Bridge boss both the **Colossus Celestial** and
+the **Alpha Celestial**. **[OPEN]** Same creature (e.g. "the Colossus, an Alpha
+Celestial"), or should one name be used?
+
+## When each hero becomes playable
+
+Playable characters unlock at story moments: the player starts a level as the
+new character.
+
+| Hero | First playable | Notes |
+| ---- | ---- | ---- |
+| Jaun | Start of the game | Only playable hero through Stage 1 and The Bridge |
+| Khris | Stage 2, the school day | Morning after The Bridge |
+| Bunty | After **the Prison Break** | Jaun starts training him with his staff, which Bunty first calls **"The Stick"**. As it's upgraded to extend for longer-range attacks, it becomes the **Staff of Zulu**. |
+| Shauna | The **Swordstone Village** chapter | The player plays as her while Jaun and Khris help fight off ninja assassins. |
+
+**[OPEN]** Can the player switch freely between unlocked heroes after that?
 
 ---
 
@@ -77,8 +96,11 @@ level as the new character. **[OPEN]** When do Bunty and Shauna join?
 | ---- | ---- | ---- |
 | 1 | The Sand Serpent | After the Hotel (end of Act 1) |
 | 2 | The Beast | Dark Tournament, final cage fight |
-| 3 | The Colossus Celestial | The Bridge |
-| 4–9 | **[OPEN]** | |
+| 3 | The Colossus Celestial | The Bridge (Stage 2, Chapter 1) |
+| 4–9 | Revealed as the game's story is written | |
+
+**Current focus:** fight patterns for bosses 1–3 (to be written with
+Game Studios `/design-system`).
 
 **Celestials**: all are pale white and made of a smooth, marble-like material
 that breaks apart and fades away when they're defeated. Besides the Colossus,
@@ -91,7 +113,7 @@ spawns with better rare drops.
 
 1. The Edge / the Arrowhead
 2. The Hotel in the Middle of Nowhere (simple)
-3. Sand Serpent arena **[OPEN]** its own map, or part of the storm desert?
+3. The storm flight run, ending in the eye of the storm (Sand Serpent arena)
 4. Duneport (market)
 5. The Valley of Death (flight run)
 6. The Great Gate (greybox exists)
