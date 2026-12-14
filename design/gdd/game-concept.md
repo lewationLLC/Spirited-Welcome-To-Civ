@@ -102,6 +102,7 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 **Jaun's wind attacks and their upgrade paths:**
 - **Air Slash** (first ranged attack): an arc of cutting wind → wider arc → more damage → passes through more enemies.
 - **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
+- **Secondary element: Fire (blue flame).** Jaun's fire is **blue** and made of **potential energy**, not heat for fighting: it's never used defensively. It lets him see and unlock the potential in the world around him: his eyes show possible outcomes, and what someone or something looks like with its full potential realized. Players first see it in the Colossus finisher (Final Flame).
 - **Ultimate: Windstorm.** A burst of spinning wind that sends Air Slashes in every direction around him and pushes everything back, for about **7 seconds**. Jaun also gets a speed boost, and anyone he runs into takes slashing damage and knockback.
 
 **Shauna's ice spells and their upgrade paths:**

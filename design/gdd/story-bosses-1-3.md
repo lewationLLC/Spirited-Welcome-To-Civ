@@ -140,7 +140,7 @@ ranged fire attack he fires after sitting on a rooftop to charge it.
 | **1. Siege** (protect the city) | 100–65% | **Sword cleave** down at the bridge (marker on the bridge; big city damage if it lands). **Shield bash** sends a wave across the river at the bridge. **Marble shards** flung at the city (small city damage; can be shot down). | While Khris holds its attention, Jaun hits the **elbow** and **shoulder** anchor points of its sword arm. Breaking them makes it **drop its sword into the river**. Knocking a cleave off target with an Aerrow saves the city. |
 | **2. Shield Wall** | 65–25% | It raises its **shield** against whoever it's watching and swats with it; **sword-less punches**; it tries to swat anything hovering still for 6 s. Its attacks on the city get faster if neither twin is pestering it. | Rest on rooftops to recover stamina and charge; Khris sits and charges **Flare of Fire** to blast its shield aside. While the shield is down, Jaun breaks the **knee** and **neck** anchor points. |
 | **3. Heart** | 25–0% | Its **chest glows**; it fires a **beam of white light** from its chest that sweeps toward the city (put yourself in its path to take the damage instead of the city), and it **claps** both hands at the twins (dodge up or down). | Hit the **chest anchor point** while Khris draws the beam. At 5% health the finisher starts. |
-| **Finisher** | — | **Final Flame.** Jaun uses his **secondary element, Fire**, to draw in potential energy from all around him. Khris fires his charged **Flare of Fire** into it, and Jaun supercharges it into **Final Flame**. | Final Flame hits the Colossus in the chest and sends it flying back into the river, where it blows apart into marble chunks that **dissipate into white dust**. |
+| **Finisher** | — | **Final Flame** (cutscene special attack; never usable in normal play). Players see **Jaun's blue flame for the first time**: his fire is made of **potential energy**, and he draws it in from all around him. Khris fires his charged **Flare of Fire**, which is pure **kinetic energy**, into it. Fed a huge amount of potential energy all at once, Khris's fire becomes **Final Flame** and explodes with the force of an H-bomb. | Final Flame hits the Colossus in the chest and sends it flying back into the river, where it blows apart into marble chunks that **dissipate into white dust**. |
 
 ### States and Transitions
 
@@ -214,8 +214,8 @@ unblockable flash (red) over the boss; ground markers for stomps and dives.
 
 ## Open Questions
 
-1. Does Jaun's Fire (his secondary element) appear anywhere before the Colossus finisher, or is Final Flame its first showing?
-2. Does Final Flame unlock anything for the player afterwards (a combo with Khris, Jaun's Fire spells)?
+None for bosses 1–3 right now. Settled: Final Flame is the first time players
+see Jaun's fire, and it's a one-off special attack, not a player ability.
 
 ## Boss Roster (beyond 1–3)
 
@@ -244,7 +244,7 @@ prompt starts with the same style line those use:
 | 4 | Cage fight | Dark torchlit palette. An underground chain-link cage arena packed with a shouting crowd; the hunched beast fighter clings to the cage wall above a 16-year-old Black boy with long dark locs who crouches ready to dodge. |
 | 5 | Colossus model sheet | A colossal knight in shining medieval plate armor with a closed helm, a longsword and a kite shield, all made of pale white smooth marble; glowing anchor points at the joints and chest; tiny human figures for scale. |
 | 6 | The Bridge | A colossal pale-white marble knight with sword and shield stands knee-deep in a wide river over a long stone bridge and a futuristic-classical city; two 16-year-old Black boys fly at it, one riding the wind, one propelled by fire from his feet and hands. |
-| 7 | Final Flame | A huge blast of fire slams into a colossal white marble knight's chest and throws it backwards into the river, its armor breaking apart into marble chunks that dissolve into white dust; two boys on a rooftop below, one wreathed in fire drawing in energy, one firing a charged blast of flame. |
+| 7 | Final Flame | A huge blast of fire slams into a colossal white marble knight's chest and throws it backwards into the river, its armor breaking apart into marble chunks that dissolve into white dust; two boys on a rooftop below, one wreathed in swirling BLUE flame drawing in energy, his eyes glowing blue, the other firing a charged blast of orange-red flame into it. |
 
 **Generated 2026-12-14, first pass** (in Kilo's Higgsfield library; replaced by v2 below):
 - Sand Serpent v1: `36ef73cd-bbe9-4d4a-9b46-2f9801831455` (too light; scales not jagged)
