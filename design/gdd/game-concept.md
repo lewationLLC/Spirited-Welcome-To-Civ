@@ -94,10 +94,15 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 
 | Character | Power | Fighting style | Ultimate rank |
 | ---- | ---- | ---- | ---- |
-| **Jaun** | Wind | Mostly kicks: lots of jumping and spinning attacks. Movement kit exists in the greybox (double jump, flight, wind dash, gust). | 1 (strongest, slowest charge) |
-| **Khris** | Fire | Balanced hands and feet, like kickboxing, plus slashing attacks. | 2 |
+| **Jaun** | Wind (secondary: Fire) | Mostly kicks: lots of jumping and spinning attacks. Movement kit exists in the greybox (double jump, flight, wind dash, gust). Ranged attacks and ultimate below. | 1 (strongest, slowest charge) |
+| **Khris** | Fire | Balanced hands and feet, like kickboxing, plus slashing attacks. Flies with fire propulsion from his feet, balancing with fire from his hands (like Iron Man). Charged heavy ranged attack: **Flare of Fire**. | 2 |
 | **Shauna** | Ice | Sword plus ice spells (see below). | 3 |
 | **Bunty** | Staff / Shapeshifting | Summons a staff and swings it wildly at first; faces weaker, slower enemies early since he starts weak and slow. After special training with Jaun he gets swift, solid slashes and pokes. | 4 (weakest, fastest charge) |
+
+**Jaun's wind attacks and their upgrade paths:**
+- **Air Slash** (first ranged attack): an arc of cutting wind → wider arc → more damage → passes through more enemies.
+- **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
+- **Ultimate: Windstorm.** A burst of spinning wind that sends Air Slashes in every direction around him and pushes everything back, for about **7 seconds**. Jaun also gets a speed boost, and anyone he runs into takes slashing damage and knockback.
 
 **Shauna's ice spells and their upgrade paths:**
 - Freezing cone.

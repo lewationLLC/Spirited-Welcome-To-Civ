@@ -26,7 +26,7 @@ teaches **counters and using the arena**, and the Colossus Celestial teaches
 Jaun at this point is mostly martial arts (kicks, jumping and spinning
 attacks) with weak wind spells: double jump, flight, wind dash and a short
 gust. The Serpent is the exception: it's fought entirely in the air with
-wind spells (Wind Slices and Aerrow) from inside the Aerosphere.
+wind attacks (Air Slash and Aerrow) from inside the Aerosphere.
 
 ## Player Fantasy
 
@@ -55,29 +55,28 @@ watches**; she doesn't fight and can't be hurt. The whole fight is in the air:
 Jaun **orbits the Serpent inside his Aerosphere** (his sphere of wind).
 
 **Controls in this fight.** The Aerosphere orbits the Serpent automatically;
-the player moves up/down and forward/back along the orbit, dodges, and fires:
-- **Wind Slices**: quick blades of wind; cheap on mana; the main attack.
-- **Aerrow**: an extremely high-PSI, concentrated streak of wind that can tear
-  through city blocks. It needs a long charge; it's the big hit that breaks
-  armor and ends the fight.
+the player moves up/down and forward/back along the orbit, dodges, and uses
+Jaun's two ranged wind attacks (see the concept doc for their upgrades):
+- **Air Slash**: an arc of cutting wind; the main attack.
+- **Aerrow**: a cylinder of compressed air fired in a straight line, like a
+  punch. It hits harder than Air Slash and breaks armor.
 
-**The creature.** A giant serpent of sand-colored scales with ridged dark
-armor plates along its back. Weak points: the **soft throat** under its jaw,
-then the **back plates** once they crack.
+**The creature.** A giant serpent of **dark brown, jagged scales**, eel-like
+and sinuous, with a long whiskered face, **no spines** along its back, and a
+few **ridged armor plates** down its spine. It **shoots streams of sand from
+its mouth**. Weak points: the **soft throat** under its jaw, then the
+**armor plates** on its back once they crack.
 
 | Phase | Health | Pattern | How Jaun wins it |
 | ---- | ---- | ---- | ---- |
-| **1. Hunter** | 100–65% | Only its head and front leave the sand. **Lunge**: it bursts up out of the sand at the Aerosphere (a ripple in the sand below tracks Jaun first). **Sand spit**: a lobbed ball of sand that blinds (screen dusts over) for 2 s. | Dodge the lunge at the last moment; at the top of a missed lunge its **throat is exposed for 3 s**: Wind Slices to the throat. |
-| **2. Storm Rider** | 65–30% | It rises **fully out of the sand** and swims through the storm wall around the orbit. **Tail lash** cuts across the orbit path (move up or down). **Sand cyclone** pulls the Aerosphere in. **Spit volleys** (three in a row). | Wind Slices on its back while it's in the open. Each tail lash it misses leaves its back facing Jaun: focus one plate until it **cracks**. Three cracked plates ends the phase. |
-| **3. Armored Fury** | 30–0% | It coils around the eye of the storm, its plates **hardened with sand** (Wind Slices bounce off). **Dive** through the orbit; **cyclone** gets stronger. | Wind Slices only charge **Aerrow** now. When it's full, line up a dive the Serpent misses and fire **Aerrow** through a cracked plate. Two Aerrow hits end the fight. |
+| **1. Hunter** | 100–65% | Only its head and front leave the sand. **Lunge**: it bursts up out of the sand at the Aerosphere (a ripple in the sand below tracks Jaun first). **Sand stream**: a jet of sand from its mouth that sweeps across the orbit; getting caught blinds (screen dusts over) for 2 s. | Dodge the lunge at the last moment; at the top of a missed lunge its **throat is exposed for 3 s**: Air Slashes to the throat. |
+| **2. Storm Rider** | 65–30% | It rises **fully out of the sand** and swims through the storm wall around the orbit. **Tail lash** cuts across the orbit path (move up or down). **Sand cyclone** pulls the Aerosphere in. **Sand stream** bursts (three short jets in a row). | Air Slashes on its back while it's in the open. Each tail lash it misses leaves its back facing Jaun: focus one plate until it **cracks**. Three cracked plates ends the phase. |
+| **3. Armored Fury** | 30–0% | It coils around the eye of the storm, its plates **hardened with sand** (Air Slashes bounce off). **Dive** through the orbit; **cyclone** gets stronger; a long **sand stream** sweeps the whole orbit (fly above or below it). | Only **Aerrow** gets through now. Line up a dive the Serpent misses and punch an Aerrow through a cracked plate. Breaking all three hardened plates ends the fight. |
 
 **Finisher.** The *finisher* is the final blow that ends a boss fight. Here it
-is a short cutscene triggered by the last Aerrow: the wind streak tears
-through the Serpent, which falls back into the Shifting Sands, and the storm
-starts to clear. Hands off to Act 2 (Duneport).
-
-**[OPEN]** Is Aerrow Jaun's ultimate (charged by landed hits like every
-ultimate), or a separate spell he learns here?
+is a short cutscene triggered by the last Aerrow: it punches through the
+Serpent, which falls back into the Shifting Sands, and the storm starts to
+clear. Hands off to Act 2 (Duneport).
 
 ### Boss 2: The Beast
 
@@ -86,21 +85,23 @@ Breach. Fights 1 and 2 are ordinary fighters that teach the counter prompt.
 The cage is round, about 20 m across, with chain-link walls and a crowd
 pressed against them. There's no ring-out; it's a knockout fight.
 
-**The creature.** A huge, beast-like fighter, not quite a man (see the
-existing "beast-like silhouette" image for mood): hunched, long arms, claws,
-twice Jaun's height. Heavy armor on its shoulders and back, bare chest.
-It fights for the **Yikiza Clan**: it belongs to **Goldjaw**, an enemy who
-comes up again in Book 5 when Khris goes to the Guild of Gold. **[OPEN]** Is
-the Beast a man transformed, a beast-man, or a creature Goldjaw keeps?
+**The fighter.** A man who fights for the **Yikiza Clan**: he belongs to
+**Goldjaw**, an enemy who comes up again in Book 5 when Khris goes to the
+Guild of Gold. He is a **Metamorphic**, a nature-type, the same type as Bunty.
+- **Human form**: a huge man, **6'9" and 285 lb** of bulky muscle.
+- **Beast form**: a werewolf/chimera with **dark skin and red eyes**; thicker,
+  tougher skin, **fur all over, a tail and large bat-like wings**.
+
+He enters the cage in human form and transforms when phase 2 starts.
 
 | Phase | Health | Pattern | How Jaun wins it |
 | ---- | ---- | ---- | ---- |
-| **1. Brawler** | 100–60% | **Claw combo** (3 hits, the third has a counter flash). **Charge** across the cage. **Grab** (unblockable, red flash): if caught, mash to break free or take big damage. | **Counter** the third claw for a heavy hit. **Dodge the charge** so it smashes into the cage wall: it's **tangled in the chain-link for 3 s** (opening). |
-| **2. Wall Crawler** | 60–25% | The Beast climbs the cage walls and **pounces from above** (shadow marker). **Cage shake**: it rattles the cage and Jaun staggers if he's touching a wall. The crowd starts throwing junk into the cage (small damage, random). | **Gust** it off the wall mid-climb (first required use of a spell; costs mana) or dodge the pounce: a missed pounce leaves it **face-down for 3 s**. |
-| **3. Frenzy** | 25–0% | Faster, every claw combo has a counter flash, and it **roars** (a ring of force that knocks Jaun back unless he jumps it). Each counter it eats makes it angrier and faster. | A rhythm fight: counter, counter, counter. Three counters in a row = **stagger**, then a long combo. The crowd starts chanting for Jaun. |
+| **1. Brawler** (human form) | 100–60% | **Punch combo** (3 hits, the third has a counter flash). **Charge** across the cage. **Grab** (unblockable, red flash): if caught, mash to break free or take big damage. | **Counter** the third punch for a heavy hit. **Dodge the charge** so it smashes into the cage wall: it's **tangled in the chain-link for 3 s** (opening). |
+| **2. Transformed** (beast form) | 60–25% | Cutscene beat: he transforms; his tougher skin means plain hits do less damage. He **flies up with his bat wings** and **dives from above** (shadow marker), and climbs the cage walls. **Cage shake**: it rattles the cage and Jaun staggers if he's touching a wall. The crowd starts throwing junk into the cage (small damage, random). | **Aerrow** knocks him out of the air or off the wall (costs mana), or dodge the dive: a missed dive leaves him **face-down for 3 s**. |
+| **3. Frenzy** (beast form) | 25–0% | Faster, claw and tail-whip combos, every combo has a counter flash, and it **roars** (a ring of force that knocks Jaun back unless he jumps it). Each counter it eats makes it angrier and faster. | A rhythm fight: counter, counter, counter. Three counters in a row = **stagger**, then a long combo. The crowd starts chanting for Jaun. |
 
-**Finisher**: Jaun leaps off the cage wall and drives a flying kick into its
-chest; the Beast goes through the cage door. Crowe's cutscene follows.
+**Finisher**: Jaun leaps off the cage wall and drives a flying kick into his
+chest; the Beast goes through the cage door and turns back into a man. Crowe's cutscene follows.
 
 ### Boss 3: The Colossus Celestial (an Alpha Celestial)
 
@@ -116,24 +117,30 @@ Spear until the Siege at the end of Act 2.
 the bridge and the city lower it; if it reaches zero, the mission fails.
 Civilians themselves are scenery.
 
-**The creature.** Like every Celestial: **pale white, smooth marble-like**,
-featureless, with faint light inside its cracks. The Colossus is enormous:
-roughly **25–30× Jaun's height**, waist-deep in the river. When it's defeated
-the marble **breaks apart and dissipates** into white dust and light.
+**The creature.** Like every Celestial, it's **pale white, smooth and
+marble-like**, and when it's defeated it **breaks apart and dissipates** into
+white dust and light. The Colossus is a **giant knight in shining armor**:
+full medieval plate armor with a closed helm, a **sword and a shield**, all
+the same pale marble. It's enormous, roughly **25–30× Jaun's height**, and
+stands with its knees underwater.
 
-**Working in tandem.** The Colossus focuses one twin at a time (its head turns
-toward its target, and a marker shows who). The twin it isn't watching gets the
-openings. The player can call Khris to **draw its attention** (a cooldown
-command), or follow Khris's lead when he does it on his own.
+**Flying.** Jaun flies on the wind. **Khris flies with fire propulsion** from
+his feet and **balances by shooting fire from his hands**, like Iron Man.
+
+**Working in tandem.** The twins **stay in the air for most of the fight** and
+**land on rooftops to rest and charge** their attacks. **Khris draws the
+Colossus's attention** (he's the one it's watching; a marker shows it) while
+**Jaun strikes its anchor points**: its **joints** (elbows, shoulders, knees
+at the waterline, neck) and the **centre of its chest**. Anchor points glow
+where its armor joins. Khris's heavy attack is **Flare of Fire**, a charged
+ranged fire attack he fires after sitting on a rooftop to charge it.
 
 | Phase | Health | Pattern | How the twins win it |
 | ---- | ---- | ---- | ---- |
-| **1. Siege** (protect the city) | 100–65% | **Hammer fist** on the bridge (marker on the bridge; big city damage if it lands). **Wave**: it sweeps an arm through the river, sending a wave at the bridge. **Marble shards** fired at the city (small city damage, can be shot down). | **Intercept**: hit its fist or arm while it's winding up to knock the attack off target (no city damage). When it's focused on Khris, hit the **glowing cracks in its forearms**. Crack both arms and it **staggers back** from the bridge. |
-| **2. Ascent** (on its body) | 65–25% | The twins fly up to it and land on its body: **shoulder → collarbone → head**. It **swats** (red flash: fly clear), **shakes** (hold on, stamina drains), and keeps hammering the city if both twins are on one side. | Split up: one twin draws it, the other breaks the **glowing crack** at each stop. Leaving the city alone too long costs city health, so this phase is a race. |
-| **3. Heart** | 25–0% | It rises out of the river to its thighs, chest cracks blazing. **Clap** with both hands (dodge up or down). **Light beam** from its chest that sweeps toward the city (block it with your body: takes your health instead of the city's). | While its hands are apart after a clap, hit the chest crack. At 5% health the ultimate meter is **forced full**. |
-| **Finisher** | — | A **twin combination attack**: Jaun's wind and Khris's fire together (first time the game shows Jaun's ultimate at full power), bare-handed, straight through its chest. | The Colossus breaks apart into marble chunks that **dissipate into white dust** before they hit the river. |
-
-**[OPEN]** How does Khris fly (fire propulsion?), and does his part of the finisher preview his own ultimate?
+| **1. Siege** (protect the city) | 100–65% | **Sword cleave** down at the bridge (marker on the bridge; big city damage if it lands). **Shield bash** sends a wave across the river at the bridge. **Marble shards** flung at the city (small city damage; can be shot down). | While Khris holds its attention, Jaun hits the **elbow** and **shoulder** anchor points of its sword arm. Breaking them makes it **drop its sword into the river**. Knocking a cleave off target with an Aerrow saves the city. |
+| **2. Shield Wall** | 65–25% | It raises its **shield** against whoever it's watching and swats with it; **sword-less punches**; it tries to swat anything hovering still for 6 s. Its attacks on the city get faster if neither twin is pestering it. | Rest on rooftops to recover stamina and charge; Khris sits and charges **Flare of Fire** to blast its shield aside. While the shield is down, Jaun breaks the **knee** and **neck** anchor points. |
+| **3. Heart** | 25–0% | Its **chest glows**; it fires a **beam of white light** from its chest that sweeps toward the city (put yourself in its path to take the damage instead of the city), and it **claps** both hands at the twins (dodge up or down). | Hit the **chest anchor point** while Khris draws the beam. At 5% health the finisher starts. |
+| **Finisher** | — | **Final Flame.** Jaun uses his **secondary element, Fire**, to draw in potential energy from all around him. Khris fires his charged **Flare of Fire** into it, and Jaun supercharges it into **Final Flame**. | Final Flame hits the Colossus in the chest and sends it flying back into the river, where it blows apart into marble chunks that **dissipate into white dust**. |
 
 ### States and Transitions
 
@@ -143,9 +150,9 @@ Death in any phase → restart that phase with full player health and mana, ulti
 ### Interactions with Other Systems
 
 - **Combat**: landed hits charge the ultimate; blocked or armored hits don't.
-- **Mana/stamina**: the Serpent fight runs on mana (Wind Slices, Aerrow); Colossus phase 2 shaking drains stamina; the Beast phase 2 uses mana for Gust.
+- **Mana/stamina**: the Serpent fight runs on mana (Air Slash, Aerrow); flight drains stamina in the Colossus fight, and rooftops are where it refills; the Beast phase 2 uses mana for Aerrow.
 - **Movement kit**: the whole Serpent fight is in the Aerosphere; the Colossus fight is all flight.
-- **Partner AI**: the Colossus fight needs Khris as an AI partner with a "draw attention" command.
+- **Partner AI**: in the Colossus fight Khris is an AI partner who draws its attention and charges Flare of Fire on rooftops.
 - **Loot/progression**: every story boss drops **a lot of XP and 2–3 spirit orbs**.
 - **Telemetry** (already in the greybox): log phase reached, deaths per phase and time per phase for tuning.
 
@@ -162,7 +169,7 @@ Death in any phase → restart that phase with full player health and mana, ulti
 - Both twins hover in one spot too long in the Colossus fight: it swats anything still for more than 6 s.
 - City health hits zero during a phase beat or the finisher: the finisher wins; the city can't fail after the last hit lands.
 - Beast tangled in the cage at the moment it changes phase: the phase beat waits until it's free.
-- Player has no mana in Beast phase 2: a wall pounce miss still opens it up, so Gust is helpful, not required.
+- Player has no mana in Beast phase 2: a missed dive still opens him up, so Aerrow is helpful, not required.
 
 ## Dependencies
 
@@ -203,13 +210,12 @@ unblockable flash (red) over the boss; ground markers for stomps and dives.
 - The city health bar in the Colossus fight can't fail after the final hit lands.
 - Every heavy attack has a tell a tester can name after one death.
 - Blocked hits never move the ultimate meter (automated test).
-- The Colossus finisher plays the full ultimate every time, even if the meter was already used in the fight.
+- The Colossus finisher (Final Flame) always plays once its health hits 5%.
 
 ## Open Questions
 
-1. Is Aerrow Jaun's ultimate, or a separate spell?
-2. What exactly is the Beast (transformed man, beast-man, or Goldjaw's creature)?
-3. How does Khris fly in the Colossus fight?
+1. Does Jaun's Fire (his secondary element) appear anywhere before the Colossus finisher, or is Final Flame its first showing?
+2. Does Final Flame unlock anything for the player afterwards (a combo with Khris, Jaun's Fire spells)?
 
 ## Boss Roster (beyond 1–3)
 
@@ -232,18 +238,18 @@ prompt starts with the same style line those use:
 
 | # | Image | Prompt (after the style line) |
 | ---- | ---- | ---- |
-| 1 | Serpent model sheet | Creature model sheet on a plain light-gray background: a giant desert serpent with sand-gold scales and ridged dark armor plates along its back, soft pale throat under a wide jaw, front view, side view, head close-up. |
+| 1 | Serpent model sheet | Creature model sheet on a plain light-gray background: a colossal eel-like sea-serpent of the desert, long sinuous body covered in jagged dark-brown scales, no spines or fins along its back, a few ridged armor plates down its spine, long whiskered face with a heavy jaw, a stream of sand jetting from its open mouth. |
 | 2 | Serpent orbit | Warm orange-brown palette. Inside the calm eye of a huge sandstorm, a giant sand serpent rears out of shifting sand dunes; a 16-year-old Black boy with long dark locs and gold hoop earrings flies around it inside a glowing sphere of swirling wind, a young woman riding on his back, a blade of wind flying from his hand. |
-| 3 | The Beast model sheet | Creature model sheet on a plain light-gray background: a huge hunched beast-like fighter, not quite a man, twice a teenager's height, long arms, claws, dark fur and scarred hide, heavy iron shoulder armor, bare chest; front, side, back views. |
+| 3 | The Beast model sheet | Two forms of the same man: a 6'9" heavily muscled Black man in fighting gear, and his transformed werewolf/chimera form with dark skin, red eyes, fur all over, a tail and large bat-like wings. |
 | 4 | Cage fight | Dark torchlit palette. An underground chain-link cage arena packed with a shouting crowd; the hunched beast fighter clings to the cage wall above a 16-year-old Black boy with long dark locs who crouches ready to dodge. |
-| 5 | Colossus model sheet | Creature model sheet on a plain light-gray background: a colossal humanoid made of pale white smooth marble, featureless face, faint white light glowing in thin cracks across its body; front and side views with a tiny human figure for scale. |
-| 6 | The Bridge | Cold pale palette. A colossal pale-white marble giant stands in a wide river with its knees underwater, towering over a long stone bridge and a futuristic-classical city; two 16-year-old Black boys launch into the air from the bridge toward it, one trailing wind, one trailing fire. |
-| 7 | Colossus defeat | A colossal white marble giant with a hole through its chest breaks apart into chunks that dissolve into white dust and light before hitting the river below; two boys hover in front of it, one wreathed in wind, one in fire, fists extended. |
+| 5 | Colossus model sheet | A colossal knight in shining medieval plate armor with a closed helm, a longsword and a kite shield, all made of pale white smooth marble; glowing anchor points at the joints and chest; tiny human figures for scale. |
+| 6 | The Bridge | A colossal pale-white marble knight with sword and shield stands knee-deep in a wide river over a long stone bridge and a futuristic-classical city; two 16-year-old Black boys fly at it, one riding the wind, one propelled by fire from his feet and hands. |
+| 7 | Final Flame | A huge blast of fire slams into a colossal white marble knight's chest and throws it backwards into the river, its armor breaking apart into marble chunks that dissolve into white dust; two boys on a rooftop below, one wreathed in fire drawing in energy, one firing a charged blast of flame. |
 
-**Generated 2026-12-14** (in Kilo's Higgsfield library):
-- #1 Sand Serpent model sheet: `36ef73cd-bbe9-4d4a-9b46-2f9801831455`
-- #3 The Beast model sheet: `c8a68cd9-b260-4122-8aa0-495dab2e38d2`
-- #5 Colossus Celestial model sheet: `d2962295-84ab-4932-96b5-418cd73b47f5`
+**Generated 2026-12-14, first pass** (in Kilo's Higgsfield library; replaced by v2 below):
+- Sand Serpent v1: `36ef73cd-bbe9-4d4a-9b46-2f9801831455` (too light; scales not jagged)
+- The Beast v1: `c8a68cd9-b260-4122-8aa0-495dab2e38d2` (size approved; needs his human form, wings and tail)
+- Faceless marble giant: `d2962295-84ab-4932-96b5-418cd73b47f5`, **shelved for the Celestials folder** as a future Celestial
 
 Use these as reference images in later scene prompts so each boss stays on-model.
 
