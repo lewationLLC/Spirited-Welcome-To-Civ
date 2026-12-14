@@ -70,9 +70,7 @@ is the day after, because school was cancelled after the attack.
 | 2-3b | Class 2: **Gym, rankings** | Khris, then cutscene | Jaun goes to get his combat ranking. The equipment can't measure him and shows **"Result Unavailable"**. He's ranked **B** based on what they know of his fighting. Crowe appears and explains the rules of the Bouts to Jaun and the player; Khris translates into the High Lucarian gibberish. |
 | 2-3c–f | Classes 3–6 | Khris | **[OPEN]** names and objectives |
 
-**Name check:** Kilo called the Bridge boss both the **Colossus Celestial** and
-the **Alpha Celestial**. **[OPEN]** Same creature (e.g. "the Colossus, an Alpha
-Celestial"), or should one name be used?
+**Name:** the Colossus is an **Alpha Celestial** (same creature). Fight design: [story-bosses-1-3.md](story-bosses-1-3.md).
 
 ## When each hero becomes playable
 
@@ -99,8 +97,7 @@ new character.
 | 3 | The Colossus Celestial | The Bridge (Stage 2, Chapter 1) |
 | 4–9 | Revealed as the game's story is written | |
 
-**Current focus:** fight patterns for bosses 1–3 (to be written with
-Game Studios `/design-system`).
+Fight patterns for bosses 1–3: [story-bosses-1-3.md](story-bosses-1-3.md).
 
 **Celestials**: all are pale white and made of a smooth, marble-like material
 that breaks apart and fades away when they're defeated. Besides the Colossus,

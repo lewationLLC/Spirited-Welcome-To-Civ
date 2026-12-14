@@ -267,9 +267,8 @@ The main cast are Black heroes from royal bloodlines, written and drawn with car
 ### Open Questions
 1. Can the player switch freely between unlocked heroes?
 2. Classes 3–6 and each class's objective.
-3. Colossus Celestial vs Alpha Celestial: one creature or two names?
-4. Bosses 4–9 (revealed as the story is written; focus now is bosses 1–3).
-5. Age rating target.
+3. Bosses 4–9 (revealed as the story is written; focus now is bosses 1–3).
+4. Age rating target.
 
 ---
 
