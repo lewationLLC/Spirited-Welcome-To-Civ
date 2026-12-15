@@ -18,7 +18,10 @@ it with real art.**
 | --- | --- | --- |
 | **Myria City** | Open-world city (Stage 2). Busy, modern, split by the river, joined by the suspension bridge. | Activities, puzzles, obstacles, the Hunt Board, shops, respawnable city bosses |
 | **Myria Valley** | Open world around the city | Respawnable valley bosses, mid-tier enemies, points of interest |
-| **The Wilds** | Forest and grassland outside the valley | Where Hunts happen. Spirit Beasts, Greater Beasts, rare Celestials (A-rank or lower) |
+| **The Wilds** | Three areas outside the valley (below) | Where Hunts happen. Spirit Beasts, Greater Beasts, rare Celestials (A-rank or lower) |
+| ↳ **Myria Forest** (west) | Deep woodland | Its own species and loot |
+| ↳ **The Grasslands** (south) | Open plains, marsh and lakes | Its own species and loot |
+| ↳ **The Mountains** (north) | Rocky and mountainous | Its own species and loot |
 | **Frozenkeep and Swordstone Village** | Smaller open world | Weapon stats and enchantments (separate design) |
 | **Crowe's Academy** | Hub | Dorm, Kiku's Forge, Arena (Bouts) |
 
@@ -186,9 +189,18 @@ Species data, the hunt scene, the Hunt Board UI and puzzle components come next.
 
 ---
 
+## The three Wilds areas (Kilo, December 2026)
+Each area spawns **different animals** and drops **different loot**, used for armor and
+weapon upgrades at Kiku's Forge. Creature references and the proposed area for each are in
+[creature-references.md](creature-references.md).
+
+**The Elemental** is a Beast made from **dormant spiritual energy**. It spawns **only in a
+dry area**. **[OPEN]** Kilo said "maybe west of the city", but west is Myria Forest: see
+creature-references.md.
+
 ## Open questions
-- How many species per Wilds area? Do different areas have different species?
-- Which creatures are the mid-tier and Greater Beast targets? (Species list from Kilo.)
+- How many species per Wilds area?
+- Which creatures are the mid-tier and Greater Beast targets? (References in; names to come from Kilo.)
 - Par time and allowed hits for each posting.
 
 Answered: time limit 25 min; failing keeps half; respawn timers run only while
