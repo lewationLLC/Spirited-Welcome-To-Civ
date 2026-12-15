@@ -265,6 +265,12 @@ prompt starts with the same style line those use:
 - Colossus fight, knight knee-deep in the river, Jaun and Khris launching from the bridge: `6c5b8bb1-d749-4be2-997f-4d2219fdcfd8` (**setting out of date**: it shows a stone arch bridge and a classical city. Redo with the suspension bridge, the modern city and the ocean behind the Colossus.)
 - Final Flame, blue flame plus Flare of Fire from a rooftop: `582ee484-736d-4ee0-a666-051ad6e01c9c`
 
+**Jaun's outfit until after the Bridge (Kilo, 2026-12-15):** the travel clothes from the Serpent scene: a cream off-white long-sleeve tunic with cloth-wrapped forearms, a tan sleeveless wrap vest, a dark brown leather belt with a wrapped cloth sash, loose tan travel trousers, and dark wrapped boots with leg wraps. A reference sheet is queued (refs: Jaun sheet `dc2c75b2-36fd-46ac-ba8a-a1a18cc9f246` + Serpent scene `23f0a51e-7d76-44f2-948f-453a01b266c1`).
+
+**Queued (blocked by Higgsfield's daily limit on 2026-12-15):**
+1. Jaun outfit sheet: front/side/back plus one floating view, close-ups of vest, sash, wraps, boots.
+2. Bridge redo: modern suspension bridge between two halves of a modern city, the Colossus knee-deep at the river mouth with the ocean behind it, **Jaun simply floating** in the outfit above (use the new outfit sheet as his reference), Khris on fire jets.
+
 Known issue: Serpent v2 still reads a little cobra-like (hood, spiky back ridge). Redo before using it as the final model.
 
 Use these as reference images in later scene prompts so each boss stays on-model.

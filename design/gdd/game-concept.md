@@ -307,7 +307,8 @@ want another fight.
 
 - [ ] Kilo answers the open questions above; status moves to Approved
 - [ ] `/setup-engine` (Unity 6) to record the tech stack
-- [ ] `/prototype` Jaun's combat (mana → stamina) against two enemy tiers
+- [x] `/prototype` Jaun's combat (mana → stamina) against two enemy tiers (Unity `CombatArena` scene)
+- [x] `/map-systems`: [systems-index.md](systems-index.md); world, hunts and spawns: [world-activities-hunts.md](world-activities-hunts.md)
 - [ ] Art test: one character in 3D painterly vs pixel art, to settle the style
 - [ ] `/map-systems` to break this into systems and a design order
 - [ ] `/design-system` for each system, starting with combat, then loot and progression
