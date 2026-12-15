@@ -267,6 +267,8 @@ prompt starts with the same style line those use:
 
 **Jaun's outfit until after the Bridge (Kilo, 2026-12-15):** the travel clothes from the Serpent scene: a cream off-white long-sleeve tunic with cloth-wrapped forearms, a tan sleeveless wrap vest, a dark brown leather belt with a wrapped cloth sash, loose tan travel trousers, and dark wrapped boots with leg wraps. A reference sheet is queued (refs: Jaun sheet `dc2c75b2-36fd-46ac-ba8a-a1a18cc9f246` + Serpent scene `23f0a51e-7d76-44f2-948f-453a01b266c1`).
 
+**Jaun's main outfit: the Academy uniform (Kilo, 2026-12-15).** Worn from his Academy days on, so it's the look for most of the game and its cutscenes. A fitted, very dark navy (near-black) school jacket, gakuran-style: long sleeves, a clean front with hidden buttons, and a **short stand-up collar that sits low around the neck** (shorter than a typical high school collar). **No hood and no scarf.** Matching dark trousers, simple dark shoes or sneakers. (Kilo's comparison was a well-known anime school uniform; we describe it in our own words and don't copy it.) A character sheet is queued in the anime style.
+
 **Queued (blocked by Higgsfield's daily limit on 2026-12-15):**
 1. Jaun outfit sheet: front/side/back plus one floating view, close-ups of vest, sash, wraps, boots.
 2. Bridge redo: modern suspension bridge between two halves of a modern city, the Colossus knee-deep at the river mouth with the ocean behind it, **Jaun simply floating** in the outfit above (use the new outfit sheet as his reference), Khris on fire jets.
