@@ -64,15 +64,14 @@ snow peaks with falling snow. Warm-lit windows and red-brown roofs against the b
 
 | Ref | Looks like | Size (from the scale figures) | Proposed role |
 |-----|-----------|-------------------------------|---------------|
-| S2 | Giant bear with ice crystals growing from its back and forearms | Huge (about 6× a person) | **Greater Beast** |
-| S3 | Mammoth-like beast with crystal spines down its back and a long crystal-studded tail | Huge | **Greater Beast** |
+| S2 | **The Wynbear**: giant bear with ice crystals growing from its back and forearms | Huge (about 6× a person) | **Greater Beast** |
+| S3 | **The Tuskan**: mammoth-like beast with crystal spines down its back and a long crystal-studded tail | Huge | **Greater Beast** |
 | S4 | Glowing ice-crystal snow leopard with crystal wings and blade tail | Large | Fast Spirit Beast, or a rare variant |
 | S5 | "Huallepen": a woolly ram with long horns, standing in icy water | Large | Spirit Beast (herd, charges) |
 | S6 | Saber-tusked tigers: an orange one and a white frost one on a rocky peak | Large | Spirit Beasts (the frost tiger for Frozenkeep) |
-| S7 | Giant ape with a white mane, ice spikes on arms and legs, long striped tail | Huge (about 6× a person) | **Greater Beast** |
+| S7 | **The Oriento**: giant ape with a white mane, ice spikes on arms and legs, long striped tail | Huge (about 6× a person) | **Greater Beast** |
 | S8 | Massive dark grizzly bear with pale scar marks | Large | Spirit Beast (the sketch notes say forests and mountains, so it could also fit the Mountains) |
 | S9 | "Vaira": a huge horned yak or bull with a bone-plated head | Large | Spirit Beast, or a tough elite |
 | 15 (batch 2) | Tusked arctic beast (Tundradon-like) | Large | Already placed in Frozenkeep |
 
-**[OPEN]** Which of these are bosses? The proposal above makes the three giants (the crystal bear,
-the crystal mammoth and the ice ape) Frozenkeep's Greater Beasts, and the rest regular Spirit Beasts.
+**Decided (Kilo):** Frozenkeep's Greater Beasts are **the Wynbear, the Tuskan and the Oriento**. The rest are regular Spirit Beasts.
