@@ -18,6 +18,24 @@
   is the Citadel on the Hill.
 
 ## The Frozen Keep (the docs so far spell it "Frozenkeep")
+
+**Decided (Kilo):** the Frozen Keep is **massive** and wraps **three sides of one mountain**. Each side has
+its own look from the references below. The castle stone is **dark grey** throughout.
+
+| Side | Reference | What's there |
+|------|-----------|--------------|
+| **South** | L6 | The walled mountain town: timber-framed houses climbing the rock to the castle, a busy gate plaza with lanterns and fires. The main way in. |
+| **Northwest** | L8 | The black fortress carved into the cliff, with the **high arched bridge over the gorge**. |
+| **Northeast** | L7 | The courtyard side with the greenhouse and the steaming hot spring under the pale red tree. It faces more mountains running over the horizon. |
+
+**The Icebox:** the gorge under the northwest bridge holds a massive lake, frozen for so long that its
+surface has turned to **permafrost**. Many believe it can't be melted. Locals call it **the Icebox**.
+**[OPEN]** Does anything live under the ice, or is something sealed in it? It would make a strong story
+hook, and the Yettiman is already made of permafrost.
+
+The image notes below are kept for reference. L4 and L5 (the ice-crystal castle and the dark castle against the glacier) aren't
+assigned to a side yet; their ice crystals and glacier wall can dress the slopes between the sides.
+
 - **L4**: a pale castle on a cliff edge, wrapped in giant blue ice crystals and frozen waterfalls,
   with a village and grazing herds on the snowy slope.
 - **L5**: a dark, many-spired castle set against a sheer glacier wall in falling snow.
