@@ -4,13 +4,18 @@
 > Other artists' work: **reference only**, kept out of the repo and never published.
 > Kilo named five places. Which image goes with which place is Claude's best reading, marked **[CHECK]** until Kilo confirms.
 
-## The Great Gate [CHECK]
+## The Great Gate
 - **L1**: a huge sandstone wall and square gate towers across a desert plain, with a mud-brick city
-  behind it and crowds and carts outside. It reads as a desert frontier gate.
+  behind it and crowds and carts outside. It reads as a desert frontier gate. **[CHECK]** This could be the
+  Great Gate seen from the Wildlands side, or **the Arrowhead** (the desert port city in
+  `design/world/`).
 - **L2**: a carved stone archway in a tall ornate wall, with braided stone patterns and spires on the
-  towers, trees along a paved road, and carts passing through. It reads as the gate seen up close.
+  towers, trees along a paved road, and carts passing through. **Confirmed:** this is already the Great
+  Gate's near-approach reference (`design/great-gate/approach-near.jpg`).
 - **L3**: a long white wall with round towers and a central gatehouse on a green hill, with a hilltop
-  town and castle above. A cart road winds up through farmland past a river.
+  town and castle above. A cart road winds up through farmland past a river. **Confirmed:** this is already
+  the Great Gate's distant-approach reference (`design/great-gate/approach-distant.jpg`). The hilltop castle
+  is the Citadel on the Hill.
 
 ## The Frozen Keep (the docs so far spell it "Frozenkeep")
 - **L4**: a pale castle on a cliff edge, wrapped in giant blue ice crystals and frozen waterfalls,
