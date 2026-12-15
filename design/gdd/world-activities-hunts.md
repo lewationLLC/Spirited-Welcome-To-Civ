@@ -22,7 +22,8 @@ it with real art.**
 | ↳ **Myria Forest** (west) | Deep woodland | Its own species and loot |
 | ↳ **The Grasslands** (south) | Open plains, marsh and lakes | Its own species and loot |
 | ↳ **The Mountains** (north) | Rocky and mountainous | Its own species and loot |
-| **Frozenkeep and Swordstone Village** | Smaller open world | Weapon stats and enchantments (separate design) |
+| **Frozenkeep and Swordstone Village** | Smaller open world | Weapon stats and enchantments (separate design); its own beasts, including the tusked arctic beast |
+| **The Cove** | Small coastal area | The ocean dragon fight: a ranged battle against a beast in the water |
 | **Crowe's Academy** | Hub | Dorm, Kiku's Forge, Arena (Bouts) |
 
 **How it's built:** each zone is its own Unity scene, loaded and unloaded around

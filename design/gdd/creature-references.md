@@ -24,15 +24,15 @@ The Hunt Board has **3 A-rank Celestials**. Refs 1 and 2 fill two slots; the thi
 | Ref | Looks like | Proposed area | Fight idea |
 |-----|-----------|---------------|-----------|
 | 9 | Huge swamp drake (salamander shape, horns, mossy hide) | Grasslands (marsh and lakes) | Heavy charges and tail sweeps; dives into water to heal or hide |
-| 10 | Long-necked ocean dragon with fin wings | Coast / river mouth (**[OPEN]**: not one of the three areas) | Strikes from the water; fight on the shore or on the water |
+| 10 | Long-necked ocean dragon with fin wings | **A small cove** (its own area) | Rises out of the water; players fire **long-range attacks** at it while it **ducks under and swings its neck** to dodge |
 | 11 | Bat-winged forest predator, very fast, a bite that "affects the mind" | Myria Forest | Hit-and-run from the canopy; bite confuses (controls flip for a moment) |
 | 12 | Pale winged dragon (mount-sized) | Mountains | Flying boss: dives and wing gusts; Jaun can fight it in the air |
 | 13 | Living tree serpent with bone scythe-arms | Myria Forest | Hides as a tree, ambushes, wide scythe sweeps |
 | 14 | Dark horned beast with a lightning tail | Mountains | Lightning strikes and charges; a storm arena |
-| 15 | Tusked, furry arctic beast with whiskers | Frozenkeep (**[OPEN]**: not one of the three areas) | Tusk jousts; protective packs (young nearby) |
+| 15 | Tusked, furry arctic beast with whiskers | **Frozenkeep**, with other Frozenkeep beasts (references to come) | Tusk jousts; protective packs (young nearby) |
 
-**[OPEN]** The Hunt Board was planned with **5 Greater Beasts**. There are 7 references, and
-two of them (ocean, arctic) live outside the three Wilds areas.
+The **5 Greater Beasts** in the three Wilds areas are refs 9, 11, 12, 13 and 14, which matches the Hunt Board plan.
+The ocean dragon (the cove) and the tusked arctic beast (Frozenkeep) are fought in their own areas.
 
 ## Moves (unlocked mostly through each hero's skill tree)
 **Khris (ref 7, fire sheet):** twin-fist fire blast; big palm-launched fireball; fire whip/spin;
