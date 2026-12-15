@@ -223,7 +223,7 @@ Not designed yet; listed so the order and art can be planned.
 
 | Boss | Type | Fought by | Where / when | Notes |
 | ---- | ---- | ---- | ---- | ---- |
-| **The Yettiman** | Story boss | **[OPEN]** | Frozen north (Frozenkeep area) | A towering giant about 12 ft tall made entirely of blue-white permafrost, harder than steel; carries a permafrost club; spirit-pressure roar. Model sheet already exists in Higgsfield (`7b6fa809`), plus fight-scene images. |
+| **The Yettiman** | Story boss | Jaun ([boss-yettiman.md](boss-yettiman.md)) | Frozen north (Frozenkeep area) | A towering giant about 12 ft tall made entirely of blue-white permafrost, harder than steel; carries a permafrost club; spirit-pressure roar. Model sheet already exists in Higgsfield (`7b6fa809`), plus fight-scene images. |
 | **Bout mini-boss** | Mini-boss | **Khris** | Academy Arena, a Bout | **[OPEN]** who and when |
 | **Yikiza Gang Lieutenant** | Boss | **Jaun, Khris and Bunty** together | An alleyway | After Bunty joins (post Prison Break). **[OPEN]** name and powers. |
 
