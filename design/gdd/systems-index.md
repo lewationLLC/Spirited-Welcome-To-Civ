@@ -27,7 +27,8 @@ without code.
 | 2 | Input | Core | MVP | Implemented | — | — |
 | 3 | Third-Person Camera | Core | MVP | Implemented | — | Player Controller |
 | 4 | Scene Loading / Zone Streaming (inferred) | Core | Alpha | In Design | world-activities-hunts.md | — |
-| 5 | Tuning Panel (dev sliders + presets) (inferred) | Meta | MVP | Implemented | — | Player Controller, Combat |
+| 5 | Control Panel (F1): Sandbox page (spawn/clear enemies, waves, god mode, game speed, lighting) + tuning sliders and presets | Meta | MVP | Implemented | — | Player Controller, Combat |
+| 5b | Kill feel: hit-stop, flying defeated bodies, last-enemy slow-motion finisher (all tunable on the Feel tab) | Core | MVP | Implemented | — | Combat |
 | 6 | Combat: strikes, counters, spells | Gameplay | MVP | Implemented | game-concept.md | Player Controller |
 | 7 | Health / Damage / Blocking | Gameplay | MVP | Implemented | — | Combat |
 | 8 | Mana and Stamina | Gameplay | MVP | Implemented | game-concept.md | Combat |
