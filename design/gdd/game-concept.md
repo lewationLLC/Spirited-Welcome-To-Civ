@@ -267,7 +267,7 @@ The main cast are Black heroes from royal bloodlines, written and drawn with car
 | ---- | ---- |
 | **Engine** | Unity 6 (6000.1.5f1, URP, new Input System). Already chosen and greyboxed. |
 | **Key Technical Challenges** | Lock-on camera and hit feel; enemy and boss AI; loot tables and rarity; save system for gear, trees and the dorm; open-world streaming for Myria Valley |
-| **Art Style** | 3D, painterly. Fallback: pixel art if the 3D look doesn't come out well. Decide after an art test (see Next Steps). |
+| **Art Style** | 3D with an anime look in game: cel shading, warm rim light and ink outlines, to match the cutscenes. (Earlier plan: 3D painterly, with pixel art as the fallback.) **Cutscenes: hybrid (decided December 2026).** Big story moments are pre-rendered 2D anime video (AI-made in Higgsfield from approved character sheets); small, repeated moments (Bout intros, knock-outs, boss roars) are made in Godot with the anime look. See `design/research/cutscene-style.md` and `design/cutscenes/reference-board.md`. |
 | **Art Pipeline Complexity** | High (four custom 3D heroes, 7–9 bosses, enemy tiers) |
 | **Audio Needs** | Moderate to high (combat, bosses, arena crowd) |
 | **Networking** | None |
@@ -333,7 +333,8 @@ want another fight.
 - [ ] `/setup-engine` (Unity 6) to record the tech stack
 - [x] `/prototype` Jaun's combat (mana → stamina) against two enemy tiers (Unity `CombatArena` scene)
 - [x] `/map-systems`: [systems-index.md](systems-index.md); world, hunts and spawns: [world-activities-hunts.md](world-activities-hunts.md)
-- [ ] Art test: one character in 3D painterly vs pixel art, to settle the style
+- [x] Style direction: anime look (hybrid cutscenes), decided December 2026. In-game toon look built in the Godot graybox.
+- [ ] Character sheets for each hero (start with Jaun and Khris), approved by Kilo before any cutscene video
 - [ ] `/map-systems` to break this into systems and a design order
 - [ ] `/design-system` for each system, starting with combat, then loot and progression
 - [ ] `/art-bible` from the Visual Library and the location briefs

@@ -25,6 +25,9 @@ image-to-video model, then cut the clips together in an editor with music,
 sound effects and flash frames. Which exact tools this creator used is not
 public. That part is a guess.
 
+**Decided (Kilo, December 2026): the hybrid.** Built so far in Godot: the anime look on characters, the
+in-engine cutscene player and the Bout intro, and playback for pre-rendered .ogv videos.
+
 **What I recommend for Spirited: a hybrid.**
 1. **Big story moments** (the Bridge, the Colossus finisher, first Bout,
    boss intros) are **pre-rendered AI video** made in Higgsfield, which Kilo
