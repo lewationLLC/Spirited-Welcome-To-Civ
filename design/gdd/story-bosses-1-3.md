@@ -255,7 +255,16 @@ prompt starts with the same style line those use:
 (the shelved giant is in its **Celestials** folder):
 - Sand Serpent v2 (dark brown, jagged scales, sand stream): `fa8e3f9f-bae4-4ce7-bb32-2439d65fbb54`
 - Colossus Celestial v2 (marble knight, sword and shield): `812c17ee-acf3-4594-be06-4e47a91bca78`
-- The Beast v2 (human form + winged beast form): **not generated yet**; Higgsfield's daily limit was reached. Prompt is #3 above, using Beast v1 as the reference.
+- The Beast v2 (human form + winged beast form, 2026-12-15): `8de571c8-68a3-43b4-aeb6-93a9b0743240`
+
+**Fight scenes (2026-12-15)**, same project:
+
+- Serpent fight, Aerosphere with Sol on Jaun's back, Air Slash at the throat: `23f0a51e-7d76-44f2-948f-453a01b266c1`
+- Beast fight, winged dive in the cage, Jaun's Aerrow: `a6050046-d4c6-4099-94b1-35670405d11c`
+- Colossus fight, knight knee-deep in the river, Jaun and Khris launching from the bridge: `6c5b8bb1-d749-4be2-997f-4d2219fdcfd8`
+- Final Flame, blue flame plus Flare of Fire from a rooftop: `582ee484-736d-4ee0-a666-051ad6e01c9c`
+
+Known issue: Serpent v2 still reads a little cobra-like (hood, spiky back ridge). Redo before using it as the final model.
 
 Use these as reference images in later scene prompts so each boss stays on-model.
 
