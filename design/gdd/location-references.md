@@ -30,8 +30,10 @@ its own look from the references below. The castle stone is **dark grey** throug
 
 **The Icebox:** the gorge under the northwest bridge holds a massive lake, frozen for so long that its
 surface has turned to **permafrost**. Many believe it can't be melted. Locals call it **the Icebox**.
-**[OPEN]** Does anything live under the ice, or is something sealed in it? It would make a strong story
-hook, and the Yettiman is already made of permafrost.
+**The creature below (Kilo):** something once lived in the lake's depths, but it hasn't been seen for
+**over three generations**. Some say that if you walk far enough across the surface, into the mist past the
+horizon, you can still hear its **soft groans echoing along the glass lake**. The groans would make a
+good ambient sound in that far misty stretch, and a future boss hook.
 
 The image notes below are kept for reference. L4 and L5 (the ice-crystal castle and the dark castle against the glacier) aren't
 assigned to a side yet; their ice crystals and glacier wall can dress the slopes between the sides.

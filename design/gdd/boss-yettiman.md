@@ -25,6 +25,22 @@ ends with Jaun freeing the ancient warrior spirit trapped inside the ice.
 | **Drops** | A lot of XP and 2–3 spirit orbs (every story boss) |
 | **Existing art** | Model sheet `7b6fa809`; fight scenes `50ec3d5f` (slam), `3b90318a` (draws club), `96364e56` (spirit-pressure roar), `583ebea8` (fire turns to steam), `686c150f` (spear vs club), `0567378f` (fist clash), `275fdb09` (hole through the chest, spirit rising) |
 
+## Origin (Kilo, December 2026)
+
+The Yettiman is the spirit of an **old warrior from a land far to the north**. After his village was
+burned, he sailed south looking for new conquest, but he died alone in the **blizzard that sweeps the
+north every year** and froze solid on the glass (the frozen surface of the Icebox country).
+
+He had an **Indomitable Spirit**, a rare ability that only a few people in the series have. It makes them
+**immune to mind control** and **incredibly resilient to adversity**. His spirit endured long after his
+body died, then froze over, and he became the Yettiman.
+
+Ties to the rest of the design:
+- The ancient warrior face inside the ice and the scraps of fur (below) are this man.
+- Jaun freeing the spirit at the end of the fight is the warrior finally released.
+- **[OPEN]** Indomitable Spirit as a mechanic: the Yettiman ignores staggers and status effects
+  (freeze, drench, burn) during set phases, and possibly a rare trait other characters can have.
+
 ## Player Fantasy
 
 "The lord of the north just got thrown across the field. Everyone's on the
