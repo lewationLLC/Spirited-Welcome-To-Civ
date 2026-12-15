@@ -97,13 +97,32 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 | **Jaun** | Wind (secondary: Fire) | Mostly kicks: lots of jumping and spinning attacks. Movement kit exists in the greybox (double jump, flight, wind dash, gust). Ranged attacks and ultimate below. | 1 (strongest, slowest charge) |
 | **Khris** | Fire | Balanced hands and feet, like kickboxing, plus slashing attacks. Flies with fire propulsion from his feet, balancing with fire from his hands (like Iron Man). Charged heavy ranged attack: **Flare of Fire**. | 2 |
 | **Shauna** | Ice | Sword plus ice spells (see below). | 3 |
-| **Bunty** | Staff / Shapeshifting | Summons a staff and swings it wildly at first; faces weaker, slower enemies early since he starts weak and slow. After special training with Jaun he gets swift, solid slashes and pokes. | 4 (weakest, fastest charge) |
+| **Bunty** | Staff (extends and grows) | Summons a staff and swings it wildly at first; faces weaker, slower enemies early since he starts weak and slow. After special training with Jaun he gets swift, solid slashes and pokes. The staff is "magical": it **extends and grows in size**. His **final weapon upgrades** let him cast **minor spells with elemental effects** (see Status effects below). | 4 (weakest, fastest charge) |
 
 **Jaun's wind attacks and their upgrade paths:**
 - **Air Slash** (first ranged attack): an arc of cutting wind → wider arc → more damage → passes through more enemies.
-- **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
+- **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch (look: Kilo's rolling blue air cylinder and pressure-ring references) → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
 - **Secondary element: Fire (blue flame).** Jaun's fire is **blue** and made of **potential energy**, not heat for fighting: it's never used defensively. It lets him see and unlock the potential in the world around him: his eyes show possible outcomes, and what someone or something looks like with its full potential realized. Players first see it in the Colossus finisher (Final Flame).
 - **Ultimate: Windstorm.** A burst of spinning wind that sends Air Slashes in every direction around him and pushes everything back, for about **7 seconds**. Jaun also gets a speed boost, and anyone he runs into takes slashing damage and knockback.
+
+**Khris's fire moves (from Kilo's reference images, December 2026):**
+- **Fire-jet flight**: propulsion from his feet, balancing with his hands (already in his row above).
+- **Ground pound**: fists into the ground set off fire explosions around him, then a blast upward.
+- **Twin beams**: fire beams from one hand and one foot at once, ending in a big explosion. A candidate for his ultimate or for **Flare of Fire**.
+- **Ring punch**: a punch through a ring of fire launches a fire spear.
+- **Portal stream**: a fire stream fired through a line of rings, which focus and speed it up.
+
+**Bunty's staff and spells:**
+- The staff **extends** (longer reach on pokes and sweeps) and **grows in size** (bigger, heavier hits). Upgrades follow The Stick → the Staff of Zulu.
+- The **final upgrades** add **minor spells** that put an elemental status effect on enemies:
+  - **Burning**: burn damage over a few seconds.
+  - **Freezing**: **[OPEN]** a short freeze in place, or a slow that builds to a freeze?
+  - **Drenched**: slows movement.
+
+**Status effects (shared system):** Burning, Freezing and Drenched are one system that any attack can apply:
+Bunty's staff spells, and likely Khris's fire (burn) and Shauna's ice (slow/freeze) too. Each has a
+duration, and refreshes rather than stacks unless a Refinement says otherwise. **[OPEN]** Whether
+elements combine (for example, drenched enemies freeze faster, and fire removes drenched).
 
 **Shauna's ice spells and their upgrade paths:**
 - Freezing cone.

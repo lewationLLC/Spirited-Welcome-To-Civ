@@ -41,6 +41,7 @@ without code.
 | 15 | Celestial Ranks and rare spawns | Gameplay | Alpha | Implemented (core) | world-activities-hunts.md | Spawning |
 | 16 | City Activities (puzzles, trials, challenges) | Gameplay | Alpha | In Design | world-activities-hunts.md | Player Controller |
 | 17 | Hero Switching (Khris, Bunty, Shauna) | Gameplay | Vertical Slice | Not Started | game-concept.md | Player Controller, Combat |
+| 17b | Status Effects (burning, freezing, drenched) | Gameplay | Vertical Slice | Not Started | game-concept.md | Combat |
 | 18 | XP and Spirit Orbs | Progression | MVP | Implemented | — | Save |
 | 19 | Skill Trees (three branches) | Progression | Vertical Slice | Not Started | — | XP and Spirit Orbs |
 | 20 | Refinement (study desk) | Progression | Alpha | Not Started | game-concept.md | XP and Spirit Orbs |
