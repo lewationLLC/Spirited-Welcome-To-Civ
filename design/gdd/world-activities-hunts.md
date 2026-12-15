@@ -59,6 +59,35 @@ Jaun, Khris and Bunty (once each is unlocked). The player picks one hero at the
 Hunt Board. AI partners are a later addition, and the system is built to allow
 them.
 
+### The Hunt Board (decided by Kilo)
+Hunts are **targeted**, like a quest board. Each posting names one dangerous
+creature that threatens people, and the hunter goes out to take it down before
+it causes damage.
+
+Postings unlock in three tiers. A tier opens when **every** hunt in the tier
+before it has been cleared with **three stars**.
+
+| Tier | Postings | Unlocked by |
+| --- | --- | --- |
+| 1. Mid-tier beasts | Several (5 placeholders) | Open from the start |
+| 2. Greater Beasts | **5** | 3 stars on every mid-tier hunt |
+| 3. Celestials | **3**, all A-rank | 3 stars on every Greater Beast hunt |
+
+**Stars** (all limits are per hunt and tunable):
+- 0 stars: failed or timed out.
+- 1 star: completed, but slower than the par time.
+- 2 stars: under par, but took too many hits.
+- 3 stars: under par **and** took no more than the allowed hits.
+
+The board keeps each hunt's best stars and best time separately.
+
+**Rules decided:**
+- Time limit: **25 minutes** (generous). The clock starts on arrival, not while travelling.
+- Failing or timing out: the hero **keeps half** of what was earned.
+- Celestials: **guaranteed** on the Celestial hunts. In Myria Valley they
+  roam **rarely** (0.5% per check, lower than in the Wilds) and pay **slightly
+  more**: +25% XP and a 25% chance of a second spirit orb.
+
 ### The flow
 
 ```
@@ -76,13 +105,13 @@ Hunt Board (city) ─► Transport ─► The Wilds (smaller forest area)
 
 | Step | What happens |
 | --- | --- |
-| **Board** | Choose a hunt (area + target species) and a hero. |
+| **Board** | Choose a posting (the target creature) and a hero. |
 | **Transport** | Load the hunt's forest area. |
 | **Encounters** | 2–4 packs of **Spirit Beasts**. Each beast beaten adds to the Tracks bar. |
 | **Greater Beast** | When Tracks are full, the **Greater Beast** (the strongest of the local species) is revealed. Beating it completes the hunt. |
 | **Celestial roll** | Once per hunt, a very small chance that a Celestial (A-rank or lower) also spawns. It's optional and dangerous. |
 | **Results** | XP, coins, spirit orbs, then back to the city. |
-| **Fail** | The hero goes down → the hunt ends, and the player keeps what they earned so far (tunable). |
+| **Fail** | The hero goes down or the 25-minute limit runs out → the hunt ends, and the player keeps half of what they earned (tunable). |
 
 ### Spirit Beasts
 The animals of this world. Each has a **Spirit Expression** and **elemental
@@ -159,7 +188,9 @@ Species data, the hunt scene, the Hunt Board UI and puzzle components come next.
 
 ## Open questions
 - How many species per Wilds area? Do different areas have different species?
-- Does a hunt have a time limit?
-- Should failing a hunt keep earned rewards, keep half, or keep none?
-- Do respawn timers run while the game is closed (real time) or only while playing?
-- Can Celestials appear outside hunts (roaming the valley)?
+- Which creatures are the mid-tier and Greater Beast targets? (Species list from Kilo.)
+- Par time and allowed hits for each posting.
+
+Answered: time limit 25 min; failing keeps half; respawn timers run only while
+playing; Celestials are guaranteed on Celestial hunts and roam the valley rarely
+with slightly better loot.
