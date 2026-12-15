@@ -105,10 +105,11 @@ chest; the Beast goes through the cage door and turns back into a man. Crowe's c
 
 ### Boss 3: The Colossus Celestial (an Alpha Celestial)
 
-**Setup.** The Bridge into Myria City, the first chapter of Stage 2. A long
-stone bridge over a wide river, with Myria City behind it. The Colossus stands
-**in the river overlooking the bridge, its knees underwater**, and attacks the
-bridge and the city. **Jaun and Khris take off into the air from the bridge
+**Setup.** The Bridge into Myria City, the first chapter of Stage 2. A
+**suspension bridge** spans the river and links the two halves of a busy
+**modern city**. The Colossus comes in from the sea with **the ocean at its
+back** and stops **at the mouth of the river**, knee-deep in the water, facing
+the bridge. From there it attacks the bridge and the city on both banks. **Jaun and Khris take off into the air from the bridge
 and fight it together.** Khris is an AI partner here (he becomes playable the
 next day). Jaun has **no spear** in this fight: he doesn't use the Stormcaller
 Spear until the Siege at the end of Act 2.
@@ -186,7 +187,7 @@ quicksand slow and stamina drain.
 
 - **Serpent**: sand-gold scales, darker armor plates that crack to show glowing cracks; sand ripple tracking line; orange-brown storm wall.
 - **Beast**: dark fur, scarred hide, heavy shoulder armor; cage of chain-link and iron, torches, packed crowd.
-- **Colossus**: pale white marble, smooth and featureless, glowing cracks; dissipates into white dust and light; stone bridge over a gorge with Myria City behind.
+- **Colossus**: pale white marble, smooth and featureless, glowing cracks; dissipates into white dust and light; modern suspension bridge (towers and cables) joining two halves of a busy modern city; the Colossus at the river mouth with the open ocean behind it.
 - Each boss gets its own music cue; the Colossus finisher gets a silence beat before the hit.
 
 ## Game Feel
@@ -243,7 +244,7 @@ prompt starts with the same style line those use:
 | 3 | The Beast model sheet | Two forms of the same man: a 6'9" heavily muscled Black man in fighting gear, and his transformed werewolf/chimera form with dark skin, red eyes, fur all over, a tail and large bat-like wings. |
 | 4 | Cage fight | Dark torchlit palette. An underground chain-link cage arena packed with a shouting crowd; the hunched beast fighter clings to the cage wall above a 16-year-old Black boy with long dark locs who crouches ready to dodge. |
 | 5 | Colossus model sheet | A colossal knight in shining medieval plate armor with a closed helm, a longsword and a kite shield, all made of pale white smooth marble; glowing anchor points at the joints and chest; tiny human figures for scale. |
-| 6 | The Bridge | A colossal pale-white marble knight with sword and shield stands knee-deep in a wide river over a long stone bridge and a futuristic-classical city; two 16-year-old Black boys fly at it, one riding the wind, one propelled by fire from his feet and hands. |
+| 6 | The Bridge | A colossal pale-white marble knight with sword and shield stands knee-deep at the mouth of a river, the open ocean behind it, facing a modern suspension bridge that joins two halves of a busy modern city; two 16-year-old Black boys fly at it, one riding the wind, one propelled by fire from his feet and hands. |
 | 7 | Final Flame | A huge blast of fire slams into a colossal white marble knight's chest and throws it backwards into the river, its armor breaking apart into marble chunks that dissolve into white dust; two boys on a rooftop below, one wreathed in swirling BLUE flame drawing in energy, his eyes glowing blue, the other firing a charged blast of orange-red flame into it. |
 
 **Generated 2026-12-14, first pass** (in Kilo's Higgsfield library; replaced by v2 below):
@@ -261,7 +262,7 @@ prompt starts with the same style line those use:
 
 - Serpent fight, Aerosphere with Sol on Jaun's back, Air Slash at the throat: `23f0a51e-7d76-44f2-948f-453a01b266c1`
 - Beast fight, winged dive in the cage, Jaun's Aerrow: `a6050046-d4c6-4099-94b1-35670405d11c`
-- Colossus fight, knight knee-deep in the river, Jaun and Khris launching from the bridge: `6c5b8bb1-d749-4be2-997f-4d2219fdcfd8`
+- Colossus fight, knight knee-deep in the river, Jaun and Khris launching from the bridge: `6c5b8bb1-d749-4be2-997f-4d2219fdcfd8` (**setting out of date**: it shows a stone arch bridge and a classical city. Redo with the suspension bridge, the modern city and the ocean behind the Colossus.)
 - Final Flame, blue flame plus Flare of Fire from a rooftop: `582ee484-736d-4ee0-a666-051ad6e01c9c`
 
 Known issue: Serpent v2 still reads a little cobra-like (hood, spiky back ridge). Redo before using it as the final model.
