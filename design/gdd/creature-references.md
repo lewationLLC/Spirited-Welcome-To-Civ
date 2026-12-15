@@ -17,7 +17,7 @@ The Hunt Board has **3 A-rank Celestials**. Refs 1 and 2 fill two slots; the thi
 ## Wilds creatures
 | Ref | Creature | Kind | Proposed area |
 |-----|----------|------|---------------|
-| 4 | Rock golem with glowing runes, made of stacked stone (**the Elemental**) | Beast, made from dormant spiritual energy | Dry area only (**[OPEN]** where) |
+| 4 | Rock golem with glowing runes, made of stacked stone (**the Elemental**) | Beast, made from dormant spiritual energy | Dry area only: just north of the city, at the base of the Mountains |
 | 5 | Boulder Mimic: a rock-shelled creature with a toothy mouth | Lower-level Spirit Beast | Mountains |
 
 ## Greater Beasts (boss fights; Kilo names them later)

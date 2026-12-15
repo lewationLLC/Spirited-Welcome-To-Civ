@@ -20,7 +20,7 @@
 | Fire-jet flight | Khris | His flight (already planned) |
 | Ring punch firing a fire spear | Khris | Ring punch |
 | Fire stream through ring portals | Khris | Portal stream |
-| Video: magic circle, beam, dome blast, smoke | **[OPEN]** | Looks like a boss or Celestial signature attack |
+| Video: magic circle, beam, blast | Jaun | **Aerrow's** look: spell circle, concentrated air blast, kickback around Jaun |
 
 Bunty has no reference images yet: magical staff that extends and grows; final upgrades add minor
 spells with burning, freezing and drenched effects (see game-concept.md).

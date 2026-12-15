@@ -101,7 +101,7 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 
 **Jaun's wind attacks and their upgrade paths:**
 - **Air Slash** (first ranged attack): an arc of cutting wind → wider arc → more damage → passes through more enemies.
-- **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch (look: Kilo's rolling blue air cylinder and pressure-ring references) → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
+- **Aerrow** (second ranged attack): a cylinder of compressed air fired in a straight line, like a punch (look, from Kilo's reference video: a **spell circle** opens in front of Jaun, a **concentrated cylindrical blast** of air fires out of it with particles, and the **air around Jaun kicks back** from the force. In the Godot build.) → more damage → wider radius → two Aerrows → three Aerrows; can also gain knockback.
 - **Secondary element: Fire (blue flame).** Jaun's fire is **blue** and made of **potential energy**, not heat for fighting: it's never used defensively. It lets him see and unlock the potential in the world around him: his eyes show possible outcomes, and what someone or something looks like with its full potential realized. Players first see it in the Colossus finisher (Final Flame).
 - **Ultimate: Windstorm.** A burst of spinning wind that sends Air Slashes in every direction around him and pushes everything back, for about **7 seconds**. Jaun also gets a speed boost, and anyone he runs into takes slashing damage and knockback.
 
@@ -116,7 +116,7 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 - The staff **extends** (longer reach on pokes and sweeps) and **grows in size** (bigger, heavier hits). Upgrades follow The Stick → the Staff of Zulu.
 - The **final upgrades** add **minor spells** that put an elemental status effect on enemies:
   - **Burning**: burn damage over a few seconds.
-  - **Freezing**: **[OPEN]** a short freeze in place, or a slow that builds to a freeze?
+  - **Freezing**: each hit slows the target more and more and fills a **freeze meter above its head**. When the meter is full, the target **freezes solid for a few seconds**.
   - **Drenched**: slows movement.
 
 **Status effects (shared system):** Burning, Freezing and Drenched are one system that any attack can apply:

@@ -195,8 +195,7 @@ weapon upgrades at Kiku's Forge. Creature references and the proposed area for e
 [creature-references.md](creature-references.md).
 
 **The Elemental** is a Beast made from **dormant spiritual energy**. It spawns **only in a
-dry area**. **[OPEN]** Kilo said "maybe west of the city", but west is Myria Forest: see
-creature-references.md.
+dry area**: the dry ground **just north of the city, at the base of the Mountains**.
 
 ## Open questions
 - How many species per Wilds area?
