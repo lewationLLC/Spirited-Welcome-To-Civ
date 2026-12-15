@@ -123,6 +123,11 @@ the mana runs out. And between hunts you go back to your Academy dorm and
 Bunty's staff spells, and likely Khris's fire (burn) and Shauna's ice (slow/freeze) too. Each has a
 duration, and refreshes rather than stacks unless a Refinement says otherwise. **[OPEN]** Whether
 elements combine (for example, drenched enemies freeze faster, and fire removes drenched).
+Built in the Godot graybox (December 2026): burning ticks damage for 4 s; four freezing hits fill the meter
+(slowing up to 60% on the way) and freeze the target solid for 2.5 s, after which there is a 2 s break before
+the meter can fill again so nothing is frozen forever; drenched is 35% slower for 5 s. Frozen and drenched
+stack their slows. Academy Fire Students' bolts burn and Water Students' bolts drench. All numbers are
+sliders on the Control Panel's Status tab.
 
 **Shauna's ice spells and their upgrade paths:**
 - Freezing cone.
