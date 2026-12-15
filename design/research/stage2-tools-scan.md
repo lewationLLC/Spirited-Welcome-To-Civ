@@ -34,3 +34,13 @@ Options:
 2. **Stay in Unity, use the Unity equivalents.** PhysX, Unity Terrain, Effekseer
    for Unity, the AI Navigation package (Recast inside), and a custom
    chunk-based destruction system that restores when the player leaves.
+
+## Decision (December 2026): move to Godot
+Kilo chose to move Spirited to Godot 4.8 (C#). The combat arena is ported and passes the smoke test.
+What each tool means now:
+- **Jolt**: on. It is Godot's built-in 3D physics engine (Project Settings, Physics, 3D).
+- **Recast**: already inside Godot's navigation (NavigationRegion3D/NavigationAgent3D). Enemies move to it when the open world comes over.
+- **Terrain3D**: a GDExtension, so it drops into a C# project. Next for the open-world landscape.
+- **Effekseer**: has a Godot plugin. Pin to the scanned commit and re-scan the plugin before installing it.
+- **godot_voxel**: catch. It is a C++ engine module, so using it from C# needs Zylann's custom Godot .NET builds instead of the official download.
+  It is held until we reach destructible terrain. Then we choose between the custom build, its GDExtension build when that supports C#, or our own chunk-restore system for breakables.
