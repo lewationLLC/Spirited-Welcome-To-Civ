@@ -14,7 +14,7 @@
 The biggest gaps first. Each one blocks several cutscenes.
 
 - [ ] **Character looks for everyone except Jaun.** Only Jaun is described (16, long dark locs, gold
-      hoop earrings, travel outfit until after the Bridge). We have nothing on how **Khris, Sol, Crowe,
+      hoop earrings, travel outfit until after the Bridge, then the Academy uniform; both sheets done). We have nothing on how **Khris, Sol, Crowe,
       Yoru, Igbo, Brick, Bunty, Shauna, Jericho or Lord Jax Frost** look. A face, hair and outfit
       picture (or a few words) for each would unlock most of the cutscenes. Khris matters most: he's in
       the Bridge, the Final Flame, homeroom and the Yettiman intro.
@@ -80,7 +80,11 @@ What the look is:
 > painterly textured background, warm rim light on dark skin, cinematic low camera, stylised puffy dust
 > clouds and flying rock debris, 16:9, no text, no watermark, no logo.
 
-**Keeping faces on-model:** use Jaun's model sheet (Higgsfield `dc2c75b2`) as the reference image in
+**Keeping faces on-model:** Jaun now has two anime character sheets, saved as Higgsfield **Elements**
+(2026-12-16): **"Jaun"** = Academy uniform, his main look (sheet `2e2617ab-d564-4da9-81b4-52ffb6e24194`,
+Element `70d614f4-9ada-488f-b35f-aff5bbbf63ab`), and **"Jaun (travel)"** = travel clothes before the
+Bridge (sheet `20a5847a-cf7d-4081-91a7-6d2ddec00ad6`, Element `9eb746c3-0c62-47ff-b501-1bdb76a2988c`).
+Use the one that matches the scene (the older sheet `dc2c75b2` is retired) in
 every prompt with Jaun, and the boss sheets listed in `story-bosses-1-3.md` for each boss.
 
 ---
@@ -411,8 +415,11 @@ take off from the bridge to fight it.
 **References:**
 - story-bosses-1-3.md, Boss 3 (pale smooth marble, plate armour, closed helm, sword and shield, 25–30×
   Jaun's height; knees in the water, ocean behind).
-- Higgsfield: Colossus v2 `812c17ee`; fight scene `6c5b8bb1` is **out of date** (stone arch bridge,
-  classical city). The redo is queued.
+- Higgsfield: Colossus v2 `812c17ee`; old fight scene `6c5b8bb1` is **out of date** (stone arch bridge,
+  classical city). **Anime redo (2026-12-16): `0becfb19-4991-4331-ad81-9eff2e4e141b`**: modern
+  suspension bridge, glass-tower city on both banks, the knight in the river mouth with the ocean
+  behind, Jaun floating in his travel clothes, Khris on fire jets. The camera came out high rather
+  than low; Khris's look comes from his old image and is still a placeholder.
 - Kilo's creature refs **3** (armoured mech with a scythe) and **6** (hunched brute) are the closest
   Celestials (creature-references.md).
 - Kilo's ref **L12** (classic old town, clock tower, aqueduct) is Myria City's possible old centre.
