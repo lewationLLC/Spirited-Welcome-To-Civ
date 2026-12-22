@@ -2,59 +2,30 @@
 
 ![The Arrowhead concept art](reference.jpg)
 
-**The Arrowhead is an original design.** `reference.jpg` sets the setting,
-palette and mood, but it is **missing the city's defining landmark**: the
-giant arrowhead jutting out of the ground that the city is named for. All art
-for The Arrowhead must add it as described in
+**The Arrowhead is an original design.** It is also called **Duneport** and **the Edge** (same city).
+`reference.jpg` is an early mood picture for the warm desert palette; it predates the current design and
+shows neither the arrow nor the Dunesea. All art for The Arrowhead must follow
 [The Arrowhead landmark](#the-arrowhead-landmark) below.
 
-## Setting
+## Setting (Kilo, December 2026)
 
-A sun-baked desert port city on a sandy coast, built at the foot of a
-colossal wind-carved sandstone pillar. Rising from the heart of the city is
-a titanic obsidian arrowhead, driven point-first into the earth at an angle.
-It is the head of a real arrow, fired and fallen from the sky, its base buried and its broad blade and tang jutting
-high above the rooftops. The city takes its name from it. Two bays of water
-frame a narrow spit of land that leads straight toward the city.
+A sun-baked desert port on the **Dunesea**, a sea of amber sand that rolls like ocean waves and is
+sailed by sand-ships. The town (a few hundred homes, a market, a port where small ships rock at their
+moorings, cooking-fire smoke) has grown up in the long shadow of a giant ancient **ice arrow**, which
+gives the city its name. Farms on its edge keep Tarhorn, broad four-legged beasts whose tails spit flame.
 
 ## The Arrowhead landmark
 
-The single most important element of any depiction of the city. Nothing in
-the reference image shows it; it must be added.
+The single most important element of any depiction of the city.
 
-**Lore:** the Arrowhead is the head of an arrow that was fired and fell from
-the sky. On its way down it split the mountain range in two, carving out
-**Death Valley** (see [`../death-valley/`](../death-valley/README.md)), before
-burying itself point-first where the city now stands.
-
-- **Form:** a classic knapped stone arrowhead (leaf/triangular blade with
-  notched shoulders and a short tang), **point buried in the ground**. Roughly
-  the bottom third of the blade is underground; the wide shoulders and tang
-  are exposed and point up and back toward the sky.
-- **Facing:** the point faces **southeast**, into the mountain range that
-  stretches off into the distance. Death Valley runs dead straight from the
-  Arrowhead's tip southeast through the range, continuing its line of flight
-  (see [`../world/overhead-layout.png`](../world/overhead-layout.png)).
-- **Angle:** tilted ~20–30° from vertical, as if it struck the earth on a
-  steep descent heading southeast; the tang leans back toward the northwest. The tilt should read clearly
-  against the near-vertical rock pillar.
-- **Scale:** taller than the great domed palace by several times and at least
-  as tall as the waist of the rock pillar — visible from anywhere on the
-  coast. It is the city's skyline focal point, not a monument on a plinth.
-- **Placement:** in or just behind the city centre, between the domed palace
-  and the rock pillar, so the causeway leads the eye straight to it.
-- **Material & surface:** **obsidian** — dark, glassy knapped volcanic glass,
-  deep charcoal with a blue-violet sheen, to contrast with the warm sandstone
-  around it. Conchoidal flake scars across both faces; sharp, faintly
-  catching edges. Weathered and dusty near the ground.
-- **Impact:** the ground around its base is heaved up in a broken crater rim
-  of cracked rock and sand, which the city has built over and into —
-  terraces, stairs and buildings follow the buckled ground.
-- **Integration with the city:** buildings cluster against its base; its
-  shadow falls across part of the city. Small figures, banners or walkways
-  on the lower exposed blade help sell the scale.
-
-Open question: its exact position relative to the rock pillar.
+- **What it is:** an enormous, ancient arrow made of **ice**, so big it has become part of the land.
+  Secret, not revealed yet: it is the legendary arrow fired at Kassius.
+- **Placement and facing:** its shaft stretches back behind the town; its **tip juts out over the
+  Dunesea** like a pier, pointing **east toward the Great Gate**. The town sits in the shaft's shadow.
+- **Material & surface:** pale blue-white ice, translucent and glassy, faintly glowing at the edges,
+  weathered and sand-scoured near the ground. It catches the light and throws it back in fragments.
+- **The temple:** a small stone temple is built around the tip, nestled against the ice.
+- **Colour role:** its cold blue is the one strong contrast against all the warm amber and tan.
 
 ## Key elements (in order of visual importance)
 
@@ -96,8 +67,8 @@ Open question: its exact position relative to the rock pillar.
 | Lagoon             | Turquoise     | `#3FB7C9` |
 | Surf               | Off-white     | `#F2EEE8` |
 | Palms              | Olive green   | `#4C6B2E` |
-| Arrowhead stone    | Obsidian      | `#22232E` |
-| Arrowhead sheen    | Blue-violet   | `#5A5F8C` |
+| Arrow ice          | Pale ice blue | `#CFE8F2` |
+| Arrow ice shadow   | Glacier blue  | `#7FB3CF` |
 
 ## Mood & lighting
 

@@ -6,8 +6,8 @@ Draft overhead map of everything designed so far. Not to scale; north is up.
 `overhead-layout.svg` is the editable source; `overhead-layout.png` is the
 rendered image.
 
-- **The Arrowhead** — desert port city on the west coast. The obsidian
-  Arrowhead points **southeast**, into the mountain range.
+- **The Arrowhead** (also Duneport, the Edge) — desert port on the Dunesea, a sea of
+  sand, beside a giant ancient ice arrow whose tip points east toward the Great Gate.
 - **Mountain range** — runs northeast–southwest and continues off into the
   distance.
 - **Death Valley** — the straight cut the falling arrow made through the

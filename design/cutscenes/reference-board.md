@@ -129,12 +129,11 @@ the end.
 ## C01. Into the Arrowhead
 
 **What happens:** Jaun meets Sol, and they fly into the Arrowhead, the Edge of Civilization. First look
-at the city and its landmark: a giant obsidian arrowhead buried point-first in the ground.
-**Characters:** Jaun, Sol. **Location:** the Arrowhead (desert port city, two bays, rock pillar).
+at the city and its landmark: a giant ancient ice arrow, its tip jutting out over the Dunesea.
+**Characters:** Jaun, Sol. **Location:** the Arrowhead (also Duneport, the Edge): a desert port on the Dunesea.
 **References:**
-- `design/arrowhead/reference.jpg` and `design/arrowhead/README.md` for setting, palette and mood. The
-  picture is **missing the arrowhead itself**; the README describes it (obsidian, tilted 20–30°, point
-  southeast, crater rim built over).
+- `design/arrowhead/README.md` for the setting and the ice arrow (pale blue-white ice, tip over the
+  sand pointing east toward the Great Gate, a small temple around the tip).
 - Kilo's ref **L1** (sandstone wall and desert city, described in location-references.md) may also be
   the Arrowhead **[CHECK]**.
 - Jaun's outfit: travel clothes, described at the end of story-bosses-1-3.md.
@@ -143,19 +142,19 @@ at the city and its landmark: a giant obsidian arrowhead buried point-first in t
 calls 1.1 "Playable") **[CHECK]**.
 
 **Shots:**
-1. **Extreme wide, aerial, slow push in.** Over the sea toward the coast; the obsidian arrowhead rises
-   out of the city, taller than the palace dome. Midday blue sky, orange rock, the arrowhead a dark
-   blue-violet slash.
+1. **Extreme wide, aerial, slow push in.** Over the rolling amber Dunesea toward the town; the giant
+   ice arrow stretches across the land, its tip jutting out over the sand. Midday blue sky, warm sand,
+   the arrow a pale blue-white line catching the light.
 2. **Low angle from the causeway, looking up.** Jaun flies overhead with Sol on his back; wind whips
    his locs and wraps. Dust kicks off the causeway behind him.
 3. **Close-up, Jaun's face, rim-lit.** He sees the arrowhead for the first time. Hold.
-4. **Wide, from behind them.** They dive toward the crater rim and the terraced streets; the
-   arrowhead's shadow falls across the city.
+4. **Wide, from behind them.** They dive toward the market; the arrow's long shadow falls across the
+   town.
 
 **Key-frame prompt:**
-> [style line] A huge desert port city on a sunny coast at midday, built around a gigantic dark obsidian
-> arrowhead driven point-first into the ground at a steep angle, taller than a domed palace, its glassy
-> chipped faces catching blue-violet light. A layered red-orange sandstone rock pillar towers on the right.
+> [style line] A desert port town at midday beside a sea of rolling amber sand dunes, sand-ships at its
+> moorings, in the long shadow of a gigantic ancient arrow made of pale blue-white ice whose tip juts
+> out over the dunes, a small stone temple built around the tip.
 > In the foreground, low camera looking up, a 16-year-old Black boy with long dark locs and gold hoop
 > earrings flies on swirling wind, a young woman holding on to his back; cream tunic and tan wrap vest
 > flapping. Blue sky, wispy clouds, sand blowing off the rooftops.
@@ -265,7 +264,7 @@ manager hurry her into a Transport, a metal flying vehicle lifted by fire. Alone
 onto the Breach's farmland, and sees the Great Gate. Hands off to the Great Gate mission.
 **Characters:** Jaun. **Location:** Death Valley's southeast mouth, the farmland, the Great Gate.
 **References:**
-- `design/death-valley/README.md` (sheer sliced walls, glassy obsidian streaks, thin strip of sky).
+- `design/death-valley/README.md` (sheer sliced walls, glassy streaks, thin strip of sky).
 - `design/great-gate/approach-distant.jpg` = Kilo's ref **L3** (pale limestone wall on a green hill,
   dark gatehouse, Citadel on the Hill behind).
 - `design/great-gate/approach-near.jpg` = Kilo's ref **L2** (one giant carved arch, braided pilasters,

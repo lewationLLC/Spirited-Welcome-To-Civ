@@ -28,8 +28,7 @@ Great Gate → the Breach.
   the line of the cut running dead straight toward the horizon along the
   arrow's flight path.
 - **Walls:** split rock faces showing the mountain's layered interior; some
-  sections fused or glassy where the arrow's passage scorched them, with
-  traces of black obsidian glinting in the stone.
+  sections smoothed and glassy where the arrow's passage scarred them.
 - **Floor:** a narrow, barren, rubble-strewn floor of fallen rock and dust.
   Little or nothing grows — it should earn the name.
 - **Light:** a thin strip of sky high above; the floor is in deep shadow for
